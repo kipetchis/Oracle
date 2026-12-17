@@ -10809,4 +10809,284 @@ const DEEP_DIVES = {
     en:["The moss can hold up to twenty times its weight in water.","Peat bogs store huge amounts of carbon, more per area than forests.","Draining them releases that carbon, making them a major climate issue."],
     es:["El musgo puede retener hasta veinte veces su peso en agua.","Las turberas almacenan enormes cantidades de carbono, más por superficie que los bosques.","Su drenaje libera ese carbono y las convierte en un reto climático mayor."]
   },
+  'a61': {
+    fr:["La crevette-mante frappe avec des appendices en forme de massue accélérés à plus de 20 mètres par seconde.","La cavitation créée par le coup produit une seconde onde de choc qui assomme la proie, même en cas de coup manqué.","Ses yeux comptent jusqu'à 16 types de photorécepteurs, contre 3 chez l'humain, et voient la lumière polarisée."],
+    en:["The mantis shrimp strikes with club-shaped appendages accelerated to over 20 metres per second.","The cavitation from the blow creates a second shock wave that stuns prey even if the strike misses.","Its eyes hold up to 16 types of photoreceptors, against 3 in humans, and can see polarised light."],
+    es:["La gamba mantis golpea con apéndices en forma de maza acelerados a más de 20 metros por segundo.","La cavitación del golpe crea una segunda onda de choque que aturde a la presa aunque el golpe falle.","Sus ojos tienen hasta 16 tipos de fotorreceptores, frente a 3 en el humano, y ven la luz polarizada."],
+  },
+  'a62': {
+    fr:["Le bec du macareux moine brille sous lumière ultraviolette, un phénomène révélé par des chercheurs de l'université de Nottingham.","Cette fluorescence pourrait jouer un rôle dans les parades nuptiales ou la reconnaissance entre individus.","Le bec perd ses plaques colorées après la saison de reproduction : le macareux a alors un visage beaucoup plus terne."],
+    en:["The Atlantic puffin's beak glows under ultraviolet light, a phenomenon revealed by University of Nottingham researchers.","This fluorescence may play a role in courtship displays or individual recognition.","The beak sheds its colourful plates after the breeding season, leaving the puffin with a much duller face."],
+    es:["El pico del frailecillo atlántico brilla bajo luz ultravioleta, un fenómeno revelado por investigadores de la Universidad de Nottingham.","Esta fluorescencia podría intervenir en los cortejos o en el reconocimiento entre individuos.","El pico pierde sus placas de colores tras la época de cría: el frailecillo luce entonces un rostro mucho más apagado."],
+  },
+  'inv61': {
+    fr:["En 1903, le chimiste Édouard Bénédictus fait tomber un flacon enduit de collodion : il se fissure sans éclater en morceaux.","Il en tire le Triplex, un verre feuilleté qui retient les éclats, d'abord boudé par l'industrie automobile.","Le verre feuilleté protège aujourd'hui pare-brise, vitrages de sécurité et même les vitrines de musées."],
+    en:["In 1903, chemist Édouard Bénédictus dropped a collodion-coated flask: it cracked without shattering.","He turned the idea into Triplex, a laminated glass that holds shards together, at first ignored by the car industry.","Laminated glass now protects windscreens, security glazing and even museum display cases."],
+    es:["En 1903, el químico Édouard Bénédictus dejó caer un frasco recubierto de colodión: se agrietó sin romperse en pedazos.","De ahí nació el Triplex, un vidrio laminado que retiene los fragmentos, al principio ignorado por la industria del automóvil.","El vidrio laminado protege hoy parabrisas, acristalamientos de seguridad e incluso vitrinas de museos."],
+  },
+  'inv62': {
+    fr:["En 1942, Harry Coover rejette les cyanoacrylates : ils collent à tout, ce qui les rend inutilisables pour les viseurs qu'il développe.","Dix ans plus tard, il comprend que ce défaut est une qualité et brevète la superglue.","Elle polymérise au contact de l'humidité : une goutte suffit, et elle colle la peau aussi vite que le plastique."],
+    en:["In 1942, Harry Coover rejected cyanoacrylates: they stuck to everything, useless for the gunsights he was developing.","Ten years later he realised the flaw was a feature and patented superglue.","It polymerises on contact with moisture: one drop is enough, and it bonds skin as fast as plastic."],
+    es:["En 1942, Harry Coover rechazó los cianoacrilatos: se pegaban a todo, inútiles para las miras que desarrollaba.","Diez años después comprendió que el defecto era una virtud y patentó el superglue.","Polimeriza al contacto con la humedad: basta una gota, y pega la piel tan rápido como el plástico."],
+  },
+  'ocean61': {
+    fr:["Quand une baleine meurt et coule, sa carcasse devient un festin pour les profondeurs : requins, crabes et vers osseux s'y relaient.","Une seule carcasse peut nourrir une communauté abyssale pendant des décennies.","Les vers du genre Osedax percent les os pour en extraire les graisses, une découverte faite en 2002 au large de la Californie."],
+    en:["When a whale dies and sinks, its carcass becomes a feast for the deep: sharks, crabs and bone-eating worms take turns.","A single carcass can feed a deep-sea community for decades.","Worms of the genus Osedax bore into bones to extract fats, a discovery made in 2002 off California."],
+    es:["Cuando una ballena muere y se hunde, su cadáver se convierte en un festín para las profundidades: tiburones, cangrejos y gusanos óseos se relevan.","Un solo cadáver puede alimentar a una comunidad abisal durante décadas.","Los gusanos del género Osedax perforan los huesos para extraer las grasas, un descubrimiento de 2002 frente a California."],
+  },
+  'ocean62': {
+    fr:["Une fois par an, les coraux de la Grande Barrière libèrent leurs gamètes en masse, quelques nuits après la pleine lune de printemps.","Des milliards d'œufs et de spermatozoïdes montent en surface comme une neige inversée, saturant les prédateurs.","Cette ponte synchronisée, observée pour la première fois en 1981, maximise les chances de fécondation."],
+    en:["Once a year, Great Barrier Reef corals release their gametes en masse, a few nights after the spring full moon.","Billions of eggs and sperm rise to the surface like upside-down snow, overwhelming predators.","This synchronised spawning, first observed in 1981, maximises the chances of fertilisation."],
+    es:["Una vez al año, los corales de la Gran Barrera liberan sus gametos en masa, pocas noches después de la luna llena de primavera.","Miles de millones de huevos y espermatozoides suben a la superficie como una nieve invertida, saturando a los depredadores.","Este desove sincronizado, observado por primera vez en 1981, maximiza las probabilidades de fecundación."],
+  },
+  'p61': {
+    fr:["Le bain de forêt, ou shinrin-yoku, est né au Japon dans les années 1980 comme pratique de santé publique.","Les études de Park et ses collègues montrent une baisse du cortisol et de la tension après une marche lente en forêt.","Les arbres émettent des phytoncides, des composés que l'on inhale et qui pourraient stimuler certaines cellules immunitaires."],
+    en:["Forest bathing, or shinrin-yoku, began in Japan in the 1980s as a public-health practice.","Studies by Park and colleagues show lower cortisol and blood pressure after a slow forest walk.","Trees release phytoncides, compounds we inhale that may boost certain immune cells."],
+    es:["El baño de bosque, o shinrin-yoku, nació en Japón en los años 80 como práctica de salud pública.","Los estudios de Park y sus colegas muestran una bajada del cortisol y de la tensión tras un paseo lento por el bosque.","Los árboles emiten fitoncidas, compuestos que inhalamos y que podrían estimular ciertas células inmunitarias."],
+  },
+  'p62': {
+    fr:["L'étude d'Emmons et McCullough (2003) demandait à des volontaires de noter chaque semaine ce pour quoi ils étaient reconnaissants.","Après dix semaines, ce groupe se disait plus optimiste et faisait davantage d'exercice que le groupe témoin.","L'effet reste modeste mais robuste : quelques lignes par semaine suffisent pour l'observer."],
+    en:["Emmons and McCullough's 2003 study asked volunteers to write weekly what they were grateful for.","After ten weeks, that group felt more optimistic and exercised more than the control group.","The effect is modest but robust: a few lines a week are enough to observe it."],
+    es:["El estudio de Emmons y McCullough (2003) pedía a voluntarios anotar cada semana aquello por lo que estaban agradecidos.","Tras diez semanas, ese grupo se sentía más optimista y hacía más ejercicio que el grupo de control.","El efecto es modesto pero sólido: bastan unas líneas por semana para observarlo."],
+  },
+  's61': {
+    fr:["Le champ magnétique terrestre s'est inversé des centaines de fois : le nord magnétique devient le sud, et inversement.","La dernière inversion complète, celle de Brunhes-Matuyama, date d'environ 780 000 ans.","On lit ces inversions dans les roches volcaniques et dans les bandes magnétiques des fonds océaniques, de part et d'autre des dorsales."],
+    en:["Earth's magnetic field has reversed hundreds of times: magnetic north becomes south, and vice versa.","The last full reversal, Brunhes-Matuyama, happened about 780,000 years ago.","These reversals are recorded in volcanic rocks and in the magnetic stripes of ocean floors, on either side of mid-ocean ridges."],
+    es:["El campo magnético terrestre se ha invertido cientos de veces: el norte magnético se vuelve sur, y viceversa.","La última inversión completa, la de Brunhes-Matuyama, ocurrió hace unos 780 000 años.","Estas inversiones se leen en las rocas volcánicas y en las bandas magnéticas de los fondos oceánicos, a ambos lados de las dorsales."],
+  },
+  's62': {
+    fr:["Le graphène est une feuille de carbone d'un seul atome d'épaisseur, disposée en nid d'abeille.","Il est environ 200 fois plus résistant que l'acier à poids égal, tout en restant souple et presque transparent.","Isolé en 2004 avec du ruban adhésif et du graphite, il a valu le prix Nobel de physique 2010 à Geim et Novoselov."],
+    en:["Graphene is a sheet of carbon one atom thick, arranged in a honeycomb pattern.","It is about 200 times stronger than steel for its weight, while remaining flexible and nearly transparent.","Isolated in 2004 with sticky tape and graphite, it earned Geim and Novoselov the 2010 Nobel Prize in Physics."],
+    es:["El grafeno es una lámina de carbono de un solo átomo de grosor, dispuesta en panal de abeja.","Es unas 200 veces más resistente que el acero a igual peso, y sigue siendo flexible y casi transparente.","Aislado en 2004 con cinta adhesiva y grafito, valió el Nobel de Física 2010 a Geim y Novoselov."],
+  },
+  'sp61': {
+    fr:["Mercure tourne très lentement : un jour sidéral y dure 59 jours terrestres, mais son année n'en dure que 88.","Résultat : entre deux levers de Soleil, il s'écoule 176 jours terrestres, soit deux années mercuriennes entières.","Un observateur verrait le Soleil se lever, ralentir, reculer brièvement dans le ciel, puis repartir, à cause de la résonance 3:2 entre rotation et orbite."],
+    en:["Mercury spins very slowly: a sidereal day there lasts 59 Earth days, while its year lasts only 88.","As a result, 176 Earth days pass between two sunrises, two full Mercurian years.","An observer would see the Sun rise, slow down, briefly move backwards in the sky, then resume, because of the 3:2 spin-orbit resonance."],
+    es:["Mercurio gira muy despacio: un día sideral dura allí 59 días terrestres, mientras que su año dura solo 88.","El resultado: entre dos amaneceres pasan 176 días terrestres, dos años mercurianos completos.","Un observador vería salir el Sol, frenar, retroceder brevemente en el cielo y luego seguir, por la resonancia 3:2 entre rotación y órbita."],
+  },
+  'sp62': {
+    fr:["Sur Mars, la poussière fine de l'atmosphère diffuse la lumière rouge et laisse passer le bleu près du Soleil couchant.","Les rovers de la NASA ont photographié ce halo bleuté autour du Soleil bas sur l'horizon.","Le jour, le ciel martien est plutôt butterscotch : la poussière y diffuse la lumière autrement que l'atmosphère terrestre."],
+    en:["On Mars, fine atmospheric dust scatters red light and lets blue light through near the setting Sun.","NASA rovers have photographed this bluish halo around the low Sun.","By day, the Martian sky is butterscotch-coloured: its dust scatters light differently from Earth's atmosphere."],
+    es:["En Marte, el polvo fino de la atmósfera dispersa la luz roja y deja pasar la azul cerca del Sol poniente.","Los rovers de la NASA han fotografiado este halo azulado alrededor del Sol bajo.","De día, el cielo marciano es de tono caramelo: su polvo dispersa la luz de otro modo que la atmósfera terrestre."],
+  },
+  'u61': {
+    fr:["L'empreinte de la truffe d'un chien est unique, comme une empreinte digitale humaine.","Des clubs canins l'ont utilisée dès les années 1930 pour identifier les chiens de race.","La truffe humide capte aussi les odeurs : le chien lèche son museau pour transférer les molécules vers son organe de Jacobson."],
+    en:["A dog's nose print is unique, like a human fingerprint.","Kennel clubs used it from the 1930s to identify pedigree dogs.","The wet nose also traps scents: dogs lick their muzzles to transfer molecules to their Jacobson's organ."],
+    es:["La huella de la trufa de un perro es única, como una huella dactilar humana.","Los clubes caninos la usaron desde los años 30 para identificar perros de raza.","La trufa húmeda también capta olores: el perro se lame el hocico para llevar las moléculas a su órgano de Jacobson."],
+  },
+  'u62': {
+    fr:["Fredric Baur, chimiste chez Procter & Gamble, a conçu le tube Pringles en 1966 pour protéger les chips de la casse.","À sa mort en 2008, une partie de ses cendres a été placée dans un tube Pringles, selon son souhait.","La forme en selle des chips est un paraboloïde hyperbolique, étudié pour résister à la pression sans se briser."],
+    en:["Fredric Baur, a Procter & Gamble chemist, designed the Pringles can in 1966 to keep crisps from breaking.","When he died in 2008, part of his ashes was placed in a Pringles can, as he had wished.","The crisps' saddle shape is a hyperbolic paraboloid, engineered to resist pressure without breaking."],
+    es:["Fredric Baur, químico de Procter & Gamble, diseñó el tubo Pringles en 1966 para proteger las patatas de las roturas.","Al morir en 2008, parte de sus cenizas se colocó en un tubo Pringles, como él había deseado.","La forma de silla de las patatas es un paraboloide hiperbólico, diseñado para resistir la presión sin romperse."],
+  },
+  'ar61': {
+    fr:["Le nez du Sphinx de Gizeh manquait déjà en 1737, quand le voyageur Frédéric Louis Norden le dessina sans nez.","Le mythe du soldat de Napoléon tirant au canon sur le Sphinx est donc faux : Bonaparte n'arrive en Égypte qu'en 1798.","L'historien arabe al-Maqrîzî attribuait déjà la mutilation à un iconoclaste du XIVe siècle."],
+    en:["The Sphinx of Giza was already noseless in 1737, when traveller Frédéric Louis Norden drew it without a nose.","The tale of Napoleon's soldiers shooting it off is therefore false: Bonaparte reached Egypt only in 1798.","The Arab historian al-Maqrizi already blamed an iconoclast of the 14th century for the damage."],
+    es:["A la Esfinge de Guiza ya le faltaba la nariz en 1737, cuando el viajero Frédéric Louis Norden la dibujó sin nariz.","El mito de los soldados de Napoleón disparándole es falso: Bonaparte no llegó a Egipto hasta 1798.","El historiador árabe al-Maqrizi ya atribuía la mutilación a un iconoclasta del siglo XIV."],
+  },
+  'ar62': {
+    fr:["Le « Point de vue du Gras » de Nicéphore Niépce, pris vers 1826-1827, est la plus ancienne photographie conservée.","L'exposition a duré au moins huit heures, peut-être plusieurs jours, sur une plaque d'étain enduite de bitume de Judée.","L'image, redécouverte en 1952, est conservée à l'université du Texas à Austin."],
+    en:["Nicéphore Niépce's 'View from the Window at Le Gras', taken around 1826-1827, is the oldest surviving photograph.","The exposure lasted at least eight hours, possibly several days, on a pewter plate coated with bitumen of Judea.","The image, rediscovered in 1952, is kept at the University of Texas at Austin."],
+    es:["El «Punto de vista desde la ventana de Le Gras» de Nicéphore Niépce, tomado hacia 1826-1827, es la fotografía conservada más antigua.","La exposición duró al menos ocho horas, quizá varios días, sobre una placa de peltre recubierta de betún de Judea.","La imagen, redescubierta en 1952, se conserva en la Universidad de Texas en Austin."],
+  },
+  'b61': {
+    fr:["En 2009, des chercheurs japonais ont filmé, avec des caméras ultra-sensibles, la faible lumière émise par le corps humain.","Cette lueur, mille fois trop faible pour l'œil, varie au cours de la journée et culmine en fin d'après-midi.","Elle viendrait de réactions chimiques liées au métabolisme, un peu comme la bioluminescence des lucioles, en infiniment plus discret."],
+    en:["In 2009, Japanese researchers filmed, with ultra-sensitive cameras, the faint light emitted by the human body.","This glow, a thousand times too faint for the eye, varies through the day and peaks in late afternoon.","It likely comes from metabolic chemical reactions, like firefly bioluminescence but infinitely dimmer."],
+    es:["En 2009, investigadores japoneses filmaron, con cámaras ultrasensibles, la débil luz que emite el cuerpo humano.","Ese resplandor, mil veces demasiado débil para el ojo, varía durante el día y alcanza su máximo a última hora de la tarde.","Procedería de reacciones químicas del metabolismo, como la bioluminiscencia de las luciérnagas, pero infinitamente más discreta."],
+  },
+  'b62': {
+    fr:["La surface de la langue, avec ses papilles, forme un motif propre à chaque personne.","Des chercheurs ont proposé l'empreinte de langue comme outil biométrique, difficile à falsifier.","Elle change peu au cours de la vie, contrairement à la voix ou à l'écriture."],
+    en:["The tongue's surface, with its papillae, forms a pattern unique to each person.","Researchers have proposed tongue prints as a biometric tool that is hard to forge.","It changes little over a lifetime, unlike voice or handwriting."],
+    es:["La superficie de la lengua, con sus papilas, forma un patrón propio de cada persona.","Algunos investigadores han propuesto la huella lingual como herramienta biométrica difícil de falsificar.","Cambia poco a lo largo de la vida, a diferencia de la voz o la escritura."],
+  },
+  'f61': {
+    fr:["Chez les Aztèques, les fèves de cacao servaient de monnaie : un lapin valait environ dix fèves, un esclave une centaine.","Elles étaient aussi l'ingrédient d'une boisson amère et mousseuse réservée aux élites et aux rituels.","Les Espagnols ont conservé ce système monétaire un temps, faute de petite monnaie métallique."],
+    en:["Among the Aztecs, cacao beans served as currency: a rabbit cost about ten beans, an enslaved person around a hundred.","They were also the ingredient of a bitter, frothy drink reserved for elites and rituals.","The Spanish kept this currency system for a while, lacking small metal coinage."],
+    es:["Entre los aztecas, los granos de cacao servían de moneda: un conejo costaba unos diez granos y una persona esclavizada, un centenar.","También eran el ingrediente de una bebida amarga y espumosa reservada a las élites y los rituales.","Los españoles mantuvieron ese sistema monetario un tiempo, por falta de moneda metálica pequeña."],
+  },
+  'f62': {
+    fr:["Le sushi naît comme technique de conservation : le poisson fermentait des mois dans du riz, que l'on jetait ensuite.","Au XIXe siècle, le riz vinaigré, consommé frais avec le poisson, transforme le plat en restauration rapide d'Edo.","Le nigiri moderne, créé par Hanaya Yohei vers 1820, se mangeait à la main, debout, en quelques secondes."],
+    en:["Sushi began as a preservation technique: fish fermented for months in rice, which was then thrown away.","In the 19th century, vinegared rice eaten fresh with the fish turned it into Edo fast food.","Modern nigiri, created by Hanaya Yohei around 1820, was eaten by hand, standing up, in seconds."],
+    es:["El sushi nació como técnica de conservación: el pescado fermentaba meses en arroz, que luego se desechaba.","En el siglo XIX, el arroz avinagrado, comido fresco con el pescado, lo convirtió en comida rápida de Edo.","El nigiri moderno, creado por Hanaya Yohei hacia 1820, se comía con la mano, de pie, en segundos."],
+  },
+  'h61': {
+    fr:["En 1943, les services secrets britanniques font échouer en Espagne le corps d'un sans-abri déguisé en officier des Royal Marines.","Les faux documents qu'il portait laissent croire à un débarquement en Sardaigne et en Grèce plutôt qu'en Sicile.","L'opération Mincemeat a contribué au succès du débarquement allié en Sicile, en juillet 1943."],
+    en:["In 1943, British intelligence washed ashore in Spain the body of a homeless man dressed as a Royal Marines officer.","The fake documents he carried suggested landings in Sardinia and Greece rather than Sicily.","Operation Mincemeat helped the Allied invasion of Sicily succeed in July 1943."],
+    es:["En 1943, los servicios secretos británicos hicieron llegar a la costa española el cuerpo de un sintecho vestido de oficial de los Royal Marines.","Los documentos falsos que llevaba sugerían desembarcos en Cerdeña y Grecia en lugar de Sicilia.","La operación Mincemeat contribuyó al éxito del desembarco aliado en Sicilia, en julio de 1943."],
+  },
+  'h62': {
+    fr:["En 1651, les Pays-Bas auraient déclaré la guerre aux îles Scilly, soupçonnées d'abriter des corsaires royalistes.","Aucun combat n'aurait eu lieu, et la déclaration elle-même reste contestée par les historiens.","Un traité de paix symbolique a été signé en 1986, soit 335 ans plus tard, pour clore l'affaire en douceur."],
+    en:["In 1651, the Netherlands supposedly declared war on the Isles of Scilly, suspected of harbouring Royalist privateers.","No fighting seems to have occurred, and the declaration itself remains disputed by historians.","A symbolic peace treaty was signed in 1986, 335 years later, to close the matter gently."],
+    es:["En 1651, los Países Bajos habrían declarado la guerra a las islas Sorlingas, sospechosas de albergar corsarios realistas.","No parece que hubiera combates, y la propia declaración sigue siendo discutida por los historiadores.","Un tratado de paz simbólico se firmó en 1986, 335 años después, para cerrar el asunto con suavidad."],
+  },
+  'l61': {
+    fr:["Le rotokas, parlé sur l'île de Bougainville en Papouasie-Nouvelle-Guinée, n'utilise que 12 lettres.","Son alphabet ne compte que 5 voyelles et 7 consonnes, et ses syllabes sont presque toujours ouvertes.","Il est souvent cité comme l'alphabet le plus court au monde pour une langue vivante."],
+    en:["Rotokas, spoken on Bougainville Island in Papua New Guinea, uses only 12 letters.","Its alphabet has just 5 vowels and 7 consonants, and its syllables are almost always open.","It is often cited as the shortest alphabet of any living language."],
+    es:["El rotokas, hablado en la isla de Bougainville en Papúa Nueva Guinea, usa solo 12 letras.","Su alfabeto tiene solo 5 vocales y 7 consonantes, y sus sílabas son casi siempre abiertas.","Se cita a menudo como el alfabeto más corto de una lengua viva."],
+  },
+  'l62': {
+    fr:["Tsundoku désigne, en japonais, l'habitude d'acheter des livres et de les laisser s'empiler sans les lire.","Le mot combine tsunde, empiler, et doku, lire, avec une pointe d'autodérision assumée.","L'expression est attestée dès l'ère Meiji et a été popularisée en anglais dans les années 2010."],
+    en:["Tsundoku is the Japanese word for buying books and letting them pile up unread.","It combines tsunde, to stack, and doku, to read, with a touch of self-mockery.","The expression dates back to the Meiji era and spread into English in the 2010s."],
+    es:["Tsundoku designa, en japonés, la costumbre de comprar libros y dejarlos apilados sin leerlos.","La palabra combina tsunde, apilar, y doku, leer, con un punto de autocrítica asumida.","La expresión se atestigua desde la era Meiji y se popularizó en inglés en los años 2010."],
+  },
+  'sp061': {
+    fr:["Le 24 juin 2010, John Isner et Nicolas Mahut entament à Wimbledon le match le plus long de l'histoire du tennis.","Étalé sur trois jours, il se termine par un cinquième set de 70 jeux à 68, après 11 heures et 5 minutes de jeu.","Le tableau d'affichage, incapable de dépasser 47-47, a dû être remplacé : ce match a contribué à l'adoption du tie-break au cinquième set."],
+    en:["On 24 June 2010, John Isner and Nicolas Mahut began at Wimbledon the longest match in tennis history.","Spread over three days, it ended with a fifth set of 70 games to 68, after 11 hours and 5 minutes of play.","The scoreboard, unable to go past 47-47, had to be replaced: the match helped bring in the fifth-set tie-break."],
+    es:["El 24 de junio de 2010, John Isner y Nicolas Mahut comenzaron en Wimbledon el partido más largo de la historia del tenis.","Repartido en tres días, terminó con un quinto set de 70 juegos a 68, tras 11 horas y 5 minutos de juego.","El marcador, incapaz de pasar del 47-47, tuvo que sustituirse: el partido contribuyó a adoptar el tie-break en el quinto set."],
+  },
+  'sp062': {
+    fr:["Le golf a figuré aux Jeux olympiques de 1900 et 1904, avant d'en disparaître pendant 112 ans.","Il est revenu au programme à Rio en 2016, malgré les forfaits de plusieurs stars inquiètes du virus Zika.","Justin Rose a remporté le premier titre olympique de golf depuis 112 ans."],
+    en:["Golf appeared at the 1900 and 1904 Olympics, then vanished from the Games for 112 years.","It returned at Rio 2016, despite several stars withdrawing over Zika virus concerns.","Justin Rose won the first Olympic golf title in 112 years."],
+    es:["El golf estuvo en los Juegos Olímpicos de 1900 y 1904, antes de desaparecer durante 112 años.","Volvió al programa en Río 2016, pese a las bajas de varias estrellas preocupadas por el virus del Zika.","Justin Rose ganó el primer título olímpico de golf en 112 años."],
+  },
+  'w61': {
+    fr:["La Suède compte environ 221 800 îles, un record mondial, dont la plupart sont inhabitées.","Son archipel de Stockholm en rassemble à lui seul des dizaines de milliers, façonnées par le retrait des glaciers.","Le droit d'accès à la nature, allemansrätten, permet d'y camper librement, à condition de ne pas déranger."],
+    en:["Sweden has about 221,800 islands, a world record, most of them uninhabited.","The Stockholm archipelago alone gathers tens of thousands, shaped by retreating glaciers.","The right of public access, allemansrätten, lets people camp freely there, as long as they do not disturb."],
+    es:["Suecia cuenta con unas 221 800 islas, un récord mundial, la mayoría deshabitadas.","Solo el archipiélago de Estocolmo reúne decenas de miles, modeladas por el retroceso de los glaciares.","El derecho de acceso a la naturaleza, allemansrätten, permite acampar libremente, sin molestar."],
+  },
+  'w62': {
+    fr:["Le Soudan du Sud est devenu indépendant le 9 juillet 2011, après un référendum approuvé à plus de 98 %.","C'est le plus jeune pays reconnu par l'ONU, son 193e État membre.","Sa capitale, Djouba, est l'une des capitales les plus jeunes du monde."],
+    en:["South Sudan became independent on 9 July 2011, after a referendum approved by over 98 percent.","It is the youngest country recognised by the UN, its 193rd member state.","Its capital, Juba, is one of the youngest capitals in the world."],
+    es:["Sudán del Sur se independizó el 9 de julio de 2011, tras un referéndum aprobado por más del 98 %.","Es el país más joven reconocido por la ONU, su Estado miembro número 193.","Su capital, Yuba, es una de las capitales más jóvenes del mundo."],
+  },
+  'cel61': {
+    fr:["À la mort d'Einstein en 1955, le pathologiste Thomas Harvey prélève son cerveau sans l'accord préalable de la famille.","Il le conserve des décennies dans des bocaux, en envoie des fragments à des chercheurs et le transporte parfois dans le coffre de sa voiture.","Les études menées sur ces fragments n'ont jamais expliqué le génie d'Einstein de façon concluante."],
+    en:["When Einstein died in 1955, pathologist Thomas Harvey removed his brain without the family's prior consent.","He kept it for decades in jars, sent fragments to researchers and sometimes carried it in his car boot.","Studies of those fragments never conclusively explained Einstein's genius."],
+    es:["Al morir Einstein en 1955, el patólogo Thomas Harvey le extrajo el cerebro sin el consentimiento previo de la familia.","Lo conservó durante décadas en frascos, envió fragmentos a investigadores y a veces lo llevaba en el maletero de su coche.","Los estudios sobre esos fragmentos nunca explicaron de forma concluyente el genio de Einstein."],
+  },
+  'cel62': {
+    fr:["Christopher Lee, inoubliable Dracula et Saroumane, a enregistré un album de heavy metal symphonique à 87 ans.","Il a récidivé à 91 ans avec un album de reprises metal, devenant l'un des chanteurs metal les plus âgés à entrer dans les charts.","Il a aussi été le seul membre du casting du Seigneur des anneaux à avoir rencontré Tolkien."],
+    en:["Christopher Lee, the unforgettable Dracula and Saruman, recorded a symphonic heavy metal album at 87.","He did it again at 91 with an album of metal covers, becoming one of the oldest metal singers to chart.","He was also the only Lord of the Rings cast member to have met Tolkien."],
+    es:["Christopher Lee, inolvidable Drácula y Saruman, grabó un álbum de heavy metal sinfónico a los 87 años.","Repitió a los 91 con un álbum de versiones metal, convirtiéndose en uno de los cantantes metal más veteranos en entrar en listas.","También fue el único miembro del reparto de El Señor de los Anillos que conoció a Tolkien."],
+  },
+  'cin61': {
+    fr:["« Psychose » (1960) d'Alfred Hitchcock montre une chasse d'eau en gros plan, une première pour un grand film américain.","Le code Hays, qui régissait la morale à Hollywood, interdisait jusque-là de montrer des toilettes en fonctionnement.","La scène servait l'intrigue : Marion y déchire et fait disparaître un papier compromettant."],
+    en:["Alfred Hitchcock's 'Psycho' (1960) shows a toilet flushing in close-up, a first for a mainstream American film.","The Hays Code, Hollywood's morality rulebook, had until then forbidden showing working toilets.","The scene served the plot: Marion tears up and flushes away a compromising note."],
+    es:["«Psicosis» (1960) de Alfred Hitchcock muestra una cisterna en primer plano, una primicia en el cine comercial estadounidense.","El código Hays, que regía la moral en Hollywood, prohibía hasta entonces mostrar retretes en funcionamiento.","La escena servía a la trama: Marion rompe y tira por el retrete una nota comprometedora."],
+  },
+  'cin62': {
+    fr:["« Logistics » (2012), des artistes Erika Magnusson et Daniel Andersson, dure 857 heures, soit près de 36 jours.","Le film suit en temps réel le trajet d'un podomètre, de l'usine chinoise jusqu'à une boutique de Stockholm, en remontant la chaîne logistique.","Il a été projeté en intégralité à Uppsala en 2014, puis diffusé en ligne."],
+    en:["'Logistics' (2012), by artists Erika Magnusson and Daniel Andersson, runs 857 hours, nearly 36 days.","It follows in real time a pedometer's journey from a Chinese factory to a Stockholm shop, tracing the supply chain backwards.","It was screened in full in Uppsala in 2014, then streamed online."],
+    es:["«Logistics» (2012), de los artistas Erika Magnusson y Daniel Andersson, dura 857 horas, casi 36 días.","Sigue en tiempo real el viaje de un podómetro desde una fábrica china hasta una tienda de Estocolmo, remontando la cadena logística.","Se proyectó íntegra en Upsala en 2014 y luego se emitió en línea."],
+  },
+  'fic61': {
+    fr:["La phrase « Élémentaire, mon cher Watson » n'apparaît dans aucune des 60 histoires de Sherlock Holmes écrites par Conan Doyle.","Holmes dit « élémentaire » et « mon cher Watson », mais jamais les deux ensemble sous cette forme.","La formule s'est figée au théâtre et au cinéma, dès les années 1920."],
+    en:["The phrase 'Elementary, my dear Watson' appears in none of Conan Doyle's 60 Sherlock Holmes stories.","Holmes says 'elementary' and 'my dear Watson', but never the two together in that form.","The line crystallised on stage and screen from the 1920s onward."],
+    es:["La frase «Elemental, querido Watson» no aparece en ninguna de las 60 historias de Sherlock Holmes de Conan Doyle.","Holmes dice «elemental» y «querido Watson», pero nunca ambas cosas juntas en esa forma.","La fórmula se fijó en el teatro y el cine a partir de los años 20."],
+  },
+  'fic62': {
+    fr:["En 1893, Conan Doyle fait mourir Holmes aux chutes de Reichenbach, lassé de son personnage.","La pression des lecteurs, dont certains portaient le deuil, le pousse à le ressusciter dix ans plus tard.","« Le Chien des Baskerville » paraît en 1901, situé avant la chute, puis Holmes revient pour de bon en 1903."],
+    en:["In 1893, Conan Doyle killed Holmes at the Reichenbach Falls, tired of his character.","Pressure from readers, some of whom wore mourning, pushed him to resurrect Holmes ten years later.","'The Hound of the Baskervilles' appeared in 1901, set before the fall, and Holmes truly returned in 1903."],
+    es:["En 1893, Conan Doyle hizo morir a Holmes en las cataratas de Reichenbach, cansado de su personaje.","La presión de los lectores, algunos de luto, le empujó a resucitarlo diez años después.","«El sabueso de los Baskerville» apareció en 1901, situado antes de la caída, y Holmes volvió de verdad en 1903."],
+  },
+  'gam61': {
+    fr:["Le simlish, la langue des Sims, a été créé pour éviter de traduire les dialogues dans chaque pays.","Il mélange des sons inspirés de l'ukrainien, du français, du finnois et du tagalog, sans vocabulaire fixe.","Des artistes comme Katy Perry ont réenregistré leurs chansons en simlish pour le jeu."],
+    en:["Simlish, the language of The Sims, was created to avoid translating dialogue for every country.","It blends sounds inspired by Ukrainian, French, Finnish and Tagalog, with no fixed vocabulary.","Artists such as Katy Perry have re-recorded their songs in Simlish for the game."],
+    es:["El simlish, la lengua de Los Sims, se creó para evitar traducir los diálogos en cada país.","Mezcla sonidos inspirados en el ucraniano, el francés, el finés y el tagalo, sin vocabulario fijo.","Artistas como Katy Perry han regrabado sus canciones en simlish para el juego."],
+  },
+  'gam62': {
+    fr:["Dans Donkey Kong (1981), le héros s'appelait Jumpman et exerçait le métier de charpentier.","Il deviendra plombier dans Mario Bros. (1983), métier jugé plus adapté aux tuyaux des égouts de New York.","Son nom viendrait de Mario Segale, le propriétaire des bureaux de Nintendo of America."],
+    en:["In Donkey Kong (1981), the hero was called Jumpman and worked as a carpenter.","He became a plumber in Mario Bros. (1983), a job judged better suited to New York's sewer pipes.","His name is said to come from Mario Segale, landlord of Nintendo of America's offices."],
+    es:["En Donkey Kong (1981), el héroe se llamaba Jumpman y era carpintero.","Se convirtió en fontanero en Mario Bros. (1983), oficio juzgado más adecuado para las tuberías de Nueva York.","Su nombre vendría de Mario Segale, el propietario de las oficinas de Nintendo of America."],
+  },
+  'mus61': {
+    fr:["Le premier CD commercial a été pressé le 17 août 1982 dans une usine Philips près de Hanovre.","C'était « The Visitors » d'ABBA, choisi parce que le groupe était sous contrat avec Polydor.","Le CD avait été conçu pour contenir la Neuvième symphonie de Beethoven, d'où sa durée d'environ 74 minutes."],
+    en:["The first commercial CD was pressed on 17 August 1982 at a Philips plant near Hanover.","It was ABBA's 'The Visitors', chosen because the group was signed to Polydor.","The CD was designed to hold Beethoven's Ninth Symphony, hence its roughly 74-minute capacity."],
+    es:["El primer CD comercial se prensó el 17 de agosto de 1982 en una planta de Philips cerca de Hannover.","Fue «The Visitors» de ABBA, elegido porque el grupo tenía contrato con Polydor.","El CD se diseñó para contener la Novena sinfonía de Beethoven, de ahí su duración de unos 74 minutos."],
+  },
+  'mus62': {
+    fr:["« Yesterday », écrite par Paul McCartney, est la chanson la plus reprise au monde, avec plus de 2 200 versions recensées.","McCartney s'est réveillé avec la mélodie en tête et a cru un temps l'avoir copiée inconsciemment.","Son titre de travail était « Scrambled Eggs », en attendant des paroles définitives."],
+    en:["'Yesterday', written by Paul McCartney, is the most covered song in the world, with over 2,200 recorded versions.","McCartney woke up with the melody in his head and for a while feared he had copied it unconsciously.","Its working title was 'Scrambled Eggs', until the final lyrics arrived."],
+    es:["«Yesterday», escrita por Paul McCartney, es la canción más versionada del mundo, con más de 2 200 versiones registradas.","McCartney se despertó con la melodía en la cabeza y temió durante un tiempo haberla copiado inconscientemente.","Su título provisional era «Scrambled Eggs», a la espera de la letra definitiva."],
+  },
+  'myth61': {
+    fr:["Dans la Þrymskviða, poème de l'Edda poétique, Thor se déguise en mariée pour récupérer son marteau volé par le géant Thrym.","Loki, déguisé en servante, explique l'appétit énorme et le regard ardent de la « mariée » par huit jours de jeûne et d'impatience.","Au moment du mariage, Thor saisit Mjöllnir et massacre les géants présents."],
+    en:["In the Þrymskviða, a poem of the Poetic Edda, Thor dresses as a bride to recover his hammer, stolen by the giant Thrym.","Loki, disguised as a handmaid, blames the 'bride's' huge appetite and burning eyes on eight days of fasting and longing.","At the wedding feast, Thor seizes Mjöllnir and slaughters the giants present."],
+    es:["En la Þrymskviða, poema de la Edda poética, Thor se disfraza de novia para recuperar su martillo, robado por el gigante Thrym.","Loki, disfrazado de sirvienta, atribuye el enorme apetito y la mirada ardiente de la «novia» a ocho días de ayuno e impaciencia.","En plena boda, Thor empuña Mjöllnir y masacra a los gigantes presentes."],
+  },
+  'myth62': {
+    fr:["L'Iliade se termine aux funérailles d'Hector, bien avant la chute de Troie : le cheval de bois n'y est jamais raconté.","L'épisode est évoqué brièvement dans l'Odyssée, puis développé par Virgile dans l'Énéide, des siècles plus tard.","Les historiens doutent de l'existence d'un tel engin : il pourrait symboliser un engin de siège ou un tremblement de terre."],
+    en:["The Iliad ends with Hector's funeral, long before Troy falls: the wooden horse is never told there.","The episode is briefly mentioned in the Odyssey, then developed by Virgil in the Aeneid, centuries later.","Historians doubt such a device existed: it may symbolise a siege engine or an earthquake."],
+    es:["La Ilíada termina con los funerales de Héctor, mucho antes de la caída de Troya: el caballo de madera nunca se cuenta en ella.","El episodio se menciona brevemente en la Odisea y lo desarrolla Virgilio en la Eneida, siglos después.","Los historiadores dudan de que tal artefacto existiera: podría simbolizar una máquina de asedio o un terremoto."],
+  },
+  'psy61': {
+    fr:["En 1968, Darley et Latané montrent qu'un témoin seul aide plus volontiers qu'un témoin entouré d'autres personnes.","Chacun se repose sur les autres : c'est la diffusion de responsabilité, au cœur de l'effet du témoin.","L'expérience fondatrice mettait les sujets face à une crise d'épilepsie simulée, entendue par interphone."],
+    en:["In 1968, Darley and Latané showed that a lone witness helps more readily than one surrounded by others.","Each person leans on the rest: this diffusion of responsibility is the heart of the bystander effect.","The founding experiment confronted subjects with a simulated epileptic seizure heard over an intercom."],
+    es:["En 1968, Darley y Latané mostraron que un testigo solo ayuda más que uno rodeado de otras personas.","Cada uno se apoya en los demás: es la difusión de responsabilidad, el corazón del efecto espectador.","El experimento fundacional enfrentaba a los sujetos a una crisis epiléptica simulada, oída por un interfono."],
+  },
+  'psy62': {
+    fr:["L'expérience de Rosenthal et Jacobson (1968) a fait croire à des enseignants que certains élèves allaient « exploser » intellectuellement.","Ces élèves, choisis au hasard, ont effectivement progressé davantage : c'est l'effet Pygmalion.","Les attentes, même infondées, modifient subtilement l'attention et les encouragements donnés à chacun."],
+    en:["Rosenthal and Jacobson's 1968 experiment led teachers to believe certain pupils were about to 'bloom' intellectually.","Those pupils, chosen at random, did progress more: this is the Pygmalion effect.","Expectations, even unfounded ones, subtly change the attention and encouragement each child receives."],
+    es:["El experimento de Rosenthal y Jacobson (1968) hizo creer a unos maestros que ciertos alumnos iban a «florecer» intelectualmente.","Esos alumnos, elegidos al azar, progresaron efectivamente más: es el efecto Pigmalión.","Las expectativas, incluso infundadas, modifican sutilmente la atención y los ánimos que recibe cada uno."],
+  },
+  'dino61': {
+    fr:["Le stégosaure a vécu il y a environ 150 millions d'années, le tyrannosaure il y a 68 millions : 82 millions d'années les séparent.","Entre le T. rex et nous, il ne s'est écoulé que 66 millions d'années depuis sa disparition.","Le T. rex est donc chronologiquement plus proche de l'humain que du stégosaure, pourtant tous deux dinosaures."],
+    en:["Stegosaurus lived about 150 million years ago, Tyrannosaurus about 68 million: 82 million years separate them.","Between T. rex and us, only 66 million years have passed since its extinction.","T. rex is therefore closer in time to humans than to Stegosaurus, though both are dinosaurs."],
+    es:["El estegosaurio vivió hace unos 150 millones de años y el tiranosaurio hace 68 millones: los separan 82 millones de años.","Entre el T. rex y nosotros solo han pasado 66 millones de años desde su extinción.","El T. rex está, pues, más cerca en el tiempo del humano que del estegosaurio, aunque ambos son dinosaurios."],
+  },
+  'dino62': {
+    fr:["De nombreux dinosaures possédaient des sacs aériens reliés à leurs poumons, comme les oiseaux actuels.","L'air y circulait dans un seul sens, oxygénant le sang plus efficacement que notre respiration aller-retour.","Ces sacs pneumatisaient aussi leurs os, allégeant le squelette des géants comme des oiseaux."],
+    en:["Many dinosaurs had air sacs connected to their lungs, like modern birds.","Air flowed through them in one direction, oxygenating blood more efficiently than our in-and-out breathing.","These sacs also hollowed their bones, lightening the skeletons of giants and birds alike."],
+    es:["Muchos dinosaurios tenían sacos aéreos conectados a sus pulmones, como las aves actuales.","El aire circulaba en un solo sentido, oxigenando la sangre con más eficacia que nuestra respiración de ida y vuelta.","Esos sacos también ahuecaban sus huesos, aligerando el esqueleto de gigantes y aves."],
+  },
+  'flo61': {
+    fr:["Le bananier n'est pas un arbre : son « tronc » est formé de gaines de feuilles enroulées, sans bois.","Avec jusqu'à 7 mètres de haut, c'est la plus grande plante herbacée du monde.","Après avoir fructifié, la tige meurt, mais des rejets prennent le relais à sa base."],
+    en:["The banana plant is not a tree: its 'trunk' is made of rolled leaf sheaths, with no wood at all.","At up to 7 metres tall, it is the world's largest herbaceous plant.","After fruiting, the stem dies, but suckers at its base take over."],
+    es:["El bananero no es un árbol: su «tronco» está formado por vainas de hojas enrolladas, sin madera.","Con hasta 7 metros de altura, es la planta herbácea más grande del mundo.","Tras dar fruto, el tallo muere, pero los hijuelos de su base toman el relevo."],
+  },
+  'flo62': {
+    fr:["Le palmier Tahina, découvert à Madagascar en 2005, ne fleurit qu'une fois, après 35 à 50 ans de croissance.","Son inflorescence géante, en forme de pyramide, peut porter des centaines de fleurs et épuise l'arbre, qui meurt ensuite.","Il n'en reste que quelques dizaines d'individus sauvages, ce qui en fait l'un des palmiers les plus menacés."],
+    en:["The Tahina palm, discovered in Madagascar in 2005, flowers only once, after 35 to 50 years of growth.","Its giant pyramid-shaped inflorescence can carry hundreds of flowers and exhausts the tree, which then dies.","Only a few dozen wild individuals remain, making it one of the most endangered palms."],
+    es:["La palmera Tahina, descubierta en Madagascar en 2005, florece una sola vez, tras 35 a 50 años de crecimiento.","Su inflorescencia gigante, en forma de pirámide, puede llevar cientos de flores y agota el árbol, que muere después.","Quedan solo unas decenas de ejemplares silvestres, lo que la convierte en una de las palmeras más amenazadas."],
+  },
+  'law61': {
+    fr:["L'article 171 du Code civil français autorise le mariage posthume « pour motifs graves », avec l'autorisation du président de la République.","Le mariage prend effet rétroactivement à la veille du décès du conjoint.","Cette possibilité a été renforcée après la rupture du barrage de Malpasset en 1959, qui avait séparé des fiancés."],
+    en:["Article 171 of the French Civil Code allows posthumous marriage 'for serious reasons', with the President of the Republic's authorisation.","The marriage takes retroactive effect from the day before the spouse's death.","This possibility was strengthened after the Malpasset dam disaster of 1959, which had separated engaged couples."],
+    es:["El artículo 171 del Código civil francés permite el matrimonio póstumo «por motivos graves», con autorización del presidente de la República.","El matrimonio surte efecto retroactivo desde la víspera del fallecimiento del cónyuge.","Esta posibilidad se reforzó tras la rotura de la presa de Malpasset en 1959, que había separado a varias parejas de novios."],
+  },
+  'law62': {
+    fr:["En Allemagne, s'évader de prison n'est pas en soi une infraction : la loi reconnaît l'aspiration humaine à la liberté.","En revanche, les dégâts causés pendant l'évasion, ou l'aide apportée par des complices, restent punissables.","Le fugitif repris devra simplement purger le reste de sa peine, sans rallonge automatique."],
+    en:["In Germany, escaping from prison is not itself an offence: the law recognises the human drive for freedom.","Damage caused during the escape, or help from accomplices, remains punishable, however.","A recaptured fugitive simply serves the rest of the sentence, with no automatic extension."],
+    es:["En Alemania, escaparse de la cárcel no es en sí un delito: la ley reconoce el impulso humano hacia la libertad.","En cambio, los daños causados durante la fuga, o la ayuda de cómplices, siguen siendo punibles.","El fugitivo capturado solo deberá cumplir el resto de su pena, sin prolongación automática."],
+  },
+  'quote61': {
+    fr:["« On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux », dit le renard au Petit Prince.","Saint-Exupéry écrit le conte en exil à New York, publié en 1943, un an avant sa disparition en mission.","C'est l'un des livres les plus traduits au monde, avec plus de 300 langues et dialectes."],
+    en:["'It is only with the heart that one can see rightly. What is essential is invisible to the eye,' says the fox to the Little Prince.","Saint-Exupéry wrote the tale in exile in New York; it was published in 1943, a year before he vanished on a mission.","It is one of the most translated books in the world, in over 300 languages and dialects."],
+    es:["«Solo se ve bien con el corazón. Lo esencial es invisible a los ojos», dice el zorro al Principito.","Saint-Exupéry escribió el cuento en el exilio en Nueva York, publicado en 1943, un año antes de desaparecer en misión.","Es uno de los libros más traducidos del mundo, con más de 300 lenguas y dialectos."],
+  },
+  'quote62': {
+    fr:["« On ne se baigne jamais deux fois dans le même fleuve » nous parvient par Platon, qui attribue l'idée à Héraclite.","Aucun écrit complet d'Héraclite n'a survécu : on ne connaît sa pensée que par des fragments cités par d'autres.","Sa philosophie du devenir, « tout coule », a traversé les siècles jusqu'à la physique moderne."],
+    en:["'You cannot step into the same river twice' reaches us through Plato, who attributes the idea to Heraclitus.","No complete work of Heraclitus survives: his thought is known only from fragments quoted by others.","His philosophy of becoming, 'everything flows', has echoed down the centuries to modern physics."],
+    es:["«Nadie se baña dos veces en el mismo río» nos llega a través de Platón, que atribuye la idea a Heráclito.","No ha sobrevivido ninguna obra completa de Heráclito: su pensamiento se conoce solo por fragmentos citados por otros.","Su filosofía del devenir, «todo fluye», ha atravesado los siglos hasta la física moderna."],
+  },
+  'rec61': {
+    fr:["Andreas Mihavecz, 18 ans, est oublié 18 jours dans une cellule de la police autrichienne en 1979, sans eau ni nourriture.","Il survit en léchant la condensation sur les murs de sa cellule.","Son cas reste la plus longue survie sans eau documentée, bien au-delà des « trois jours » habituellement cités."],
+    en:["Andreas Mihavecz, 18, was forgotten for 18 days in an Austrian police cell in 1979, without water or food.","He survived by licking condensation from the cell walls.","His case remains the longest documented survival without water, far beyond the usual 'three days'."],
+    es:["Andreas Mihavecz, de 18 años, fue olvidado 18 días en una celda de la policía austriaca en 1979, sin agua ni comida.","Sobrevivió lamiendo la condensación de las paredes de su celda.","Su caso sigue siendo la supervivencia sin agua documentada más larga, muy por encima de los «tres días» habituales."],
+  },
+  'rec62': {
+    fr:["Le 26 septembre 1960, Fidel Castro parle 4 heures et 29 minutes devant l'Assemblée générale de l'ONU.","C'est le plus long discours jamais prononcé dans cette enceinte.","Il y dénonce l'impérialisme américain et défend la révolution cubaine, un an après la chute de Batista."],
+    en:["On 26 September 1960, Fidel Castro spoke for 4 hours and 29 minutes before the UN General Assembly.","It is the longest speech ever delivered in that chamber.","He denounced American imperialism and defended the Cuban revolution, a year after Batista's fall."],
+    es:["El 26 de septiembre de 1960, Fidel Castro habló 4 horas y 29 minutos ante la Asamblea General de la ONU.","Es el discurso más largo jamás pronunciado en esa sala.","Denunció el imperialismo estadounidense y defendió la revolución cubana, un año después de la caída de Batista."],
+  },
+  'rel61': {
+    fr:["Le calendrier musulman est purement lunaire : 12 mois de 29 ou 30 jours, soit environ 354 jours par an.","Il avance donc d'une dizaine de jours chaque année par rapport au calendrier solaire.","Le ramadan parcourt ainsi toutes les saisons en environ 33 ans."],
+    en:["The Muslim calendar is purely lunar: 12 months of 29 or 30 days, about 354 days a year.","It therefore moves about ten days earlier each year against the solar calendar.","Ramadan thus cycles through all the seasons in about 33 years."],
+    es:["El calendario musulmán es puramente lunar: 12 meses de 29 o 30 días, unos 354 días al año.","Avanza, pues, unos diez días cada año respecto al calendario solar.","El ramadán recorre así todas las estaciones en unos 33 años."],
+  },
+  'rel62': {
+    fr:["Göbekli Tepe, en Turquie, a été érigé il y a environ 11 600 ans, avant l'invention de l'agriculture.","Ses piliers en T, sculptés d'animaux, pèsent jusqu'à 20 tonnes et ont été taillés à la pierre par des chasseurs-cueilleurs.","Le site a été volontairement enseveli par ses bâtisseurs, ce qui l'a remarquablement conservé."],
+    en:["Göbekli Tepe, in Turkey, was built about 11,600 years ago, before the invention of agriculture.","Its T-shaped pillars, carved with animals, weigh up to 20 tonnes and were cut with stone tools by hunter-gatherers.","The site was deliberately buried by its builders, which preserved it remarkably well."],
+    es:["Göbekli Tepe, en Turquía, se erigió hace unos 11 600 años, antes de la invención de la agricultura.","Sus pilares en T, esculpidos con animales, pesan hasta 20 toneladas y fueron tallados con piedra por cazadores-recolectores.","El sitio fue enterrado deliberadamente por sus constructores, lo que lo conservó extraordinariamente."],
+  },
+  'tale61': {
+    fr:["Dans la version des frères Grimm, les demi-sœurs de Cendrillon se coupent un orteil et le talon pour faire entrer leur pied dans la pantoufle.","Le sang trahit la supercherie, et les colombes finissent par leur crever les yeux le jour des noces.","La version de Perrault, plus douce, fait pardonner Cendrillon à ses sœurs et les marie à des seigneurs."],
+    en:["In the Brothers Grimm version, Cinderella's stepsisters cut off a toe and a heel to fit the slipper.","The blood betrays the trick, and doves eventually peck out their eyes on the wedding day.","Perrault's gentler version has Cinderella forgive her sisters and marry them to lords."],
+    es:["En la versión de los hermanos Grimm, las hermanastras de Cenicienta se cortan un dedo del pie y el talón para que les quepa el zapato.","La sangre delata el engaño, y las palomas acaban sacándoles los ojos el día de la boda.","La versión de Perrault, más suave, hace que Cenicienta perdone a sus hermanas y las case con señores."],
+  },
+  'tale62': {
+    fr:["Dans la première édition des contes des Grimm (1812), la reine jalouse de Blanche-Neige est sa propre mère.","Dès l'édition de 1819, les Grimm la transforment en belle-mère, pour préserver l'image de la mère.","Le même adoucissement a touché d'autres contes, comme Hansel et Gretel."],
+    en:["In the first edition of the Grimms' tales (1812), the jealous queen in Snow White is her own mother.","From the 1819 edition, the Grimms turned her into a stepmother, to protect the image of motherhood.","The same softening touched other tales, such as Hansel and Gretel."],
+    es:["En la primera edición de los cuentos de los Grimm (1812), la reina celosa de Blancanieves es su propia madre.","Desde la edición de 1819, los Grimm la convirtieron en madrastra, para preservar la imagen de la madre.","El mismo suavizado afectó a otros cuentos, como Hansel y Gretel."],
+  },
 };
