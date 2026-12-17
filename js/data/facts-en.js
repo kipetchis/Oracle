@@ -61,6 +61,8 @@ const FACTS_EN=[
   {id:'s58',cat:'science',text:"Some bacteria breathe metal: they trade electrons with iron minerals instead of using oxygen."},
   {id:'s59',cat:'science',text:"Table salt is made from two dangerous substances: a metal that ignites in water and a toxic gas, harmless once bonded."},
   {id:'s60',cat:'science',text:"Leafcutter ants have farmed for millions of years: they cultivate a fungus and feed it chewed leaves."},
+  {id:'s61',cat:'science',text:"Earth's magnetic poles have reversed many times: the last full reversal was about 780,000 years ago, when a compass would have pointed south."},
+  {id:'s62',cat:'science',text:"Graphene is a single layer of carbon atoms, one atom thick — yet it is about 200 times stronger than steel for the same weight."},
   // <<< SCIENCE
   // >>> POSITIVE (50 faits)
   {id:'p1',cat:'positive',text:"The green sea turtle officially moved to 'least concern' status in 2025 — its populations have grown 28% since 1970."},
@@ -123,6 +125,8 @@ const FACTS_EN=[
   {id:'p58',cat:'positive',text:"Wolves have returned naturally to most European countries, after being absent from entire regions only forty years ago."},
   {id:'p59',cat:'positive',text:"Food banks and charities recover millions of tonnes of unsold food each year that once went straight to landfill."},
   {id:'p60',cat:'positive',text:"The number of countries that have abolished the death penalty has risen from a handful in the 1970s to more than 110 today."},
+  {id:'p61',cat:'positive',text:"Walking in a forest lowers cortisol, blood pressure and pulse: in Japan, 'forest bathing' (shinrin-yoku) has been studied since the 1980s, and experiments across 24 forests measured these effects against city walks."},
+  {id:'p62',cat:'positive',text:"Writing down five things you are grateful for each week makes people more optimistic: in Emmons and McCullough's 2003 experiment, those participants also exercised more and reported fewer physical symptoms."},
   // <<< POSITIVE
   // >>> FUN (50 faits)
   {id:'u1',cat:'fun',text:"Bananas are naturally radioactive. You'd have to eat ten billion at once to reach a dangerous dose — and you'd die of something else first."},
@@ -185,6 +189,8 @@ const FACTS_EN=[
   {id:'u58',cat:'fun',text:"Butterflies taste with their feet: receptors under their legs tell them whether a plant suits their caterpillars."},
   {id:'u59',cat:'fun',text:"A single dandelion can release up to 400 seeds, each fitted with a parachute able to travel several kilometres."},
   {id:'u60',cat:'fun',text:"Tetris was created in 1984 by a Soviet computer scientist who earned nothing from it for years: the revenue went to the state."},
+  {id:'u61',cat:'fun',text:"Every dog has a unique nose: the pattern of ridges and grooves on its nose print is individual, like a fingerprint, and does not change with age."},
+  {id:'u62',cat:'fun',text:"Fredric Baur, the chemist who designed the Pringles can, was so proud of his invention that when he died in 2008, part of his ashes was buried in an Original-flavour Pringles can."},
   // <<< FUN
   // >>> HISTORY (50 faits)
   {id:'h1',cat:'history',text:"Romans used human urine as mouthwash and to bleach their clothes — the ammonia it contains is indeed an effective cleaning agent."},
@@ -247,6 +253,8 @@ const FACTS_EN=[
   {id:'h58',cat:'history',text:"Zimbabwe takes its name from Great Zimbabwe, a stone city built without mortar between the 11th and 15th centuries."},
   {id:'h59',cat:'history',text:"The Hanseatic League, an alliance of trading towns around the Baltic, dominated northern commerce for nearly four centuries without being a state."},
   {id:'h60',cat:'history',text:"The Gregorian calendar erased ten days in 1582: 4 October was followed by 15 October, and some countries waited centuries to adopt it."},
+  {id:'h61',cat:'history',text:"In 1943, the British floated a corpse ashore in Spain carrying fake secret documents: Operation Mincemeat convinced Hitler that the Allies would land in Greece rather than Sicily."},
+  {id:'h62',cat:'history',text:"The '335 Years' War' between the Isles of Scilly and the Netherlands, declared in 1651, ended in 1986 without a single shot being fired — and even its declaration is disputed today."},
   // <<< HISTORY
   // >>> SPACE (50 faits)
   {id:'sp1',cat:'space',text:"A day on Venus is longer than a year on Venus — the planet rotates so slowly that the Sun rises in the west."},
@@ -309,6 +317,8 @@ const FACTS_EN=[
   {id:'sp58',cat:'space',text:"Auroras are not just an Earth phenomenon: Jupiter produces vast ones, hundreds of times more powerful than ours."},
   {id:'sp59',cat:'space',text:"The Mir station stayed almost continuously crewed for a decade before being deliberately brought down into the Pacific in 2001."},
   {id:'sp60',cat:'space',text:"The cosmic microwave background is the oldest light in the universe: released about 380,000 years after the Big Bang, it still bathes the whole sky."},
+  {id:'sp61',cat:'space',text:"A solar day on Mercury, from one sunrise to the next, lasts about 176 Earth days — two whole Mercurian years."},
+  {id:'sp62',cat:'space',text:"On Mars, sunsets are blue: fine dust in the atmosphere lets blue light stay close to the Sun, while the rest of the sky turns yellow-orange."},
   // <<< SPACE
   // >>> ANIMALS (50 faits)
   {id:'a1',cat:'animals',text:"Octopuses have three hearts, blue blood, and nine brains — one central and one per tentacle, each capable of acting independently."},
@@ -371,6 +381,8 @@ const FACTS_EN=[
   {id:'a58',cat:'animals',text:"The ocean sunfish lays hundreds of millions of eggs in a season, more than any other known vertebrate."},
   {id:'a59',cat:'animals',text:"Prairie dogs have a detailed alarm language: their calls distinguish the kind of predator, its size and even the colour of its clothing."},
   {id:'a60',cat:'animals',text:"The bombardier beetle sprays a boiling chemical jet from its abdomen, produced by a reaction triggered at the moment of firing."},
+  {id:'a61',cat:'animals',text:"The mantis shrimp hits twice with one strike: its club shoots out at over 20 m/s, then the cavitation bubbles it creates collapse and hit its prey a second time."},
+  {id:'a62',cat:'animals',text:"The Atlantic puffin's bill glows under ultraviolet light: parts of its colourful bill become fluorescent, a signal other puffins, which can see UV, may perceive."},
   // <<< ANIMALS
   // >>> BODY (50 faits)
   {id:'b1',cat:'body',text:"The DNA in just one of your cells measures about two metres long; the DNA in your entire body stretches more than 1,000 times the Earth-Sun distance."},
@@ -433,6 +445,8 @@ const FACTS_EN=[
   {id:'b58',cat:'body',text:"The spleen acts as both a blood reservoir and a filter: it removes worn-out red blood cells from circulation."},
   {id:'b59',cat:'body',text:"The circadian rhythm is set by an internal clock in the hypothalamus, reset each day by morning light."},
   {id:'b60',cat:'body',text:"Bones release a hormone, osteocalcin, that influences metabolism: the skeleton is more than a passive frame."},
+  {id:'b61',cat:'body',text:"The human body emits visible light, but about 1,000 times too faint for our eyes: this glow, measured in 2009, peaks in the late afternoon, around 4 p.m."},
+  {id:'b62',cat:'body',text:"Tongue prints are unique: the shape and texture of every tongue differ from person to person, even between identical twins."},
   // <<< BODY
   // >>> ARTS (50 faits)
   {id:'ar1',cat:'arts',text:"Salvador Dalí would often draw on the back of his restaurant cheques, knowing the owners would never cash them rather than give up the original artwork."},
@@ -495,6 +509,8 @@ const FACTS_EN=[
   {id:'ar58',cat:'arts',text:"The oldest known complete piece of musical notation is a Greek song carved on a funeral stele, the Seikilos epitaph."},
   {id:'ar59',cat:'arts',text:"Japanese prints deeply influenced the Impressionists: Van Gogh collected hundreds of them and copied several."},
   {id:'ar60',cat:'arts',text:"Shakespeare's Globe Theatre burned down in 1613 during a performance: a stage cannon set the thatched roof alight."},
+  {id:'ar61',cat:'arts',text:"The Sphinx's nose was not destroyed by Napoleon: drawings already show the Sphinx noseless in 1737, more than sixty years before the French expedition of 1798."},
+  {id:'ar62',cat:'arts',text:"The oldest surviving photograph, Niépce's View from the Window at Le Gras (1826–27), required an exposure of at least eight hours — possibly several days."},
   // <<< ARTS
   // >>> INVENTIONS (50 faits)
   {id:'inv1',cat:'inventions',text:"The microwave was invented by accident in 1945 when an engineer noticed his chocolate had melted in his pocket near a radar device."},
@@ -557,6 +573,8 @@ const FACTS_EN=[
   {id:'inv58',cat:'inventions',text:"The computer mouse was unveiled in 1968 in a demonstration that also showed clicking, windows and remote collaboration."},
   {id:'inv59',cat:'inventions',text:"Leonardo da Vinci sketched a parachute around 1485: a model built to his drawings was successfully tested five centuries later."},
   {id:'inv60',cat:'inventions',text:"Optical fibre carries light by total internal reflection, a principle demonstrated in the 19th century using a simple jet of water."},
+  {id:'inv61',cat:'inventions',text:"Safety glass was born from a dropped flask in 1903: chemist Édouard Bénédictus saw that a cellulose film left inside had held the shards together, then created Triplex glass."},
+  {id:'inv62',cat:'inventions',text:"Super glue was first rejected because it stuck too much: in 1942, Harry Coover was looking for a clear plastic for gunsights, and he only recognized his adhesive in 1951."},
   // <<< INVENTIONS
   // >>> WORLD (50 faits)
   {id:'w1',cat:'world',text:"In Switzerland, it is illegal to own just one guinea pig — the law requires at least two, as isolation is considered animal cruelty for such social animals."},
@@ -619,6 +637,8 @@ const FACTS_EN=[
   {id:'w58',cat:'world',text:"Australia has a fence more than 5,000 km long, built to protect livestock from dingoes."},
   {id:'w59',cat:'world',text:"Portugal and Spain share Europe's oldest stable border, almost unchanged since the 13th century."},
   {id:'w60',cat:'world',text:"The Philippines has more than 7,000 islands, and a good share of them still have no official name."},
+  {id:'w61',cat:'world',text:"Sweden has about 221,800 islands, more than any other country in the world — and most of them are uninhabited."},
+  {id:'w62',cat:'world',text:"South Sudan is the world's youngest country: it declared independence on 9 July 2011, after a referendum approved by 98.8% of voters."},
   // <<< WORLD
   // >>> LANGUAGE (50 faits)
   {id:'l1',cat:'language',text:"The word 'robot' comes from the Czech 'robota', meaning 'forced labour' — coined by writer Karel Čapek in a 1920 play."},
@@ -681,6 +701,8 @@ const FACTS_EN=[
   {id:'l58',cat:'language',text:"A language disappears roughly every two weeks: of the 7,000 recorded, nearly half could die out within a century."},
   {id:'l59',cat:'language',text:"The French word 'bureau' first meant a coarse woollen cloth laid over tables, before naming the table itself."},
   {id:'l60',cat:'language',text:"Hebrew is the only dead language to become a common mother tongue again: it had not been spoken daily for centuries."},
+  {id:'l61',cat:'language',text:"Rotokas, spoken in Papua New Guinea, is written with only 12 letters — the smallest alphabet in use in the world."},
+  {id:'l62',cat:'language',text:"Japanese has a word for books bought but never read, piling up at home: tsundoku, a Meiji-era pun between 'to pile up' and 'to read'."},
   // <<< LANGUAGE
   // >>> FOOD (50 faits)
   {id:'f1',cat:'food',text:"Honey is one of the few foods that never expires — archaeologists have found 3,000-year-old honey in Egyptian tombs, still perfectly edible."},
@@ -743,6 +765,8 @@ const FACTS_EN=[
   {id:'f58',cat:'food',text:"Kimchi comes in hundreds of regional recipes across Korea, far beyond the cabbage version known abroad."},
   {id:'f59',cat:'food',text:"Oysters change sex several times over their life, which complicates selective breeding."},
   {id:'f60',cat:'food',text:"Sichuan pepper is not really hot: it causes a faint electric numbness from a molecule that acts on touch nerves."},
+  {id:'f61',cat:'food',text:"Among the Aztecs, cacao beans served as money: a small rabbit cost 30 beans, an avocado just one — and counterfeit beans already existed."},
+  {id:'f62',cat:'food',text:"Sushi began not as raw fish but as a preserve: fish fermented for months in cooked rice, and the rice, turned to paste, was thrown away."},
   // <<< FOOD
   // >>> SPORTS (50 faits)
   {id:'sp01',cat:'sports',text:"Usain Bolt ran the 100 metres in 9.58 seconds in 2009 — a top speed of 44.72 km/h, faster than a galloping horse over short distances."},
@@ -805,6 +829,8 @@ const FACTS_EN=[
   {id:'sp058',cat:'sports',text:"The Boston Marathon, founded in 1897, is the oldest annual race of its kind still being run."},
   {id:'sp059',cat:'sports',text:"Football referees only began using yellow and red cards in 1970: the idea came from traffic lights."},
   {id:'sp060',cat:'sports',text:"The cycling hour record is set on a track: the rider goes round alone for sixty minutes, with no marker and no opponent."},
+  {id:'sp061',cat:'sports',text:"The longest tennis match in history lasted 11 hours 5 minutes over three days: at Wimbledon in 2010, Isner beat Mahut 70–68 in the fifth set."},
+  {id:'sp062',cat:'sports',text:"Golf vanished from the Olympic Games for 112 years: played in 1900 and 1904, it only returned at Rio in 2016."},
   // <<< SPORTS
   // >>> CELEBRITIES (50 faits)
   {id:'cel1',cat:'celebrities',text:"Before becoming an actor, Christopher Walken worked as a lion tamer in a travelling circus."},
@@ -867,6 +893,8 @@ const FACTS_EN=[
   {id:'cel58',cat:'celebrities',text:"The composer Antonio Vivaldi was a priest, nicknamed 'the red priest': he taught music at a girls' orphanage in Venice."},
   {id:'cel59',cat:'celebrities',text:"Before founding Patagonia, Yvon Chouinard forged climbing pitons by hand and sold them from the boot of his car."},
   {id:'cel60',cat:'celebrities',text:"The painter Paul Gauguin worked as a Paris stockbroker for more than ten years before giving it all up for painting, past the age of thirty-five."},
+  {id:'cel61',cat:'celebrities',text:"When Einstein died in 1955, pathologist Thomas Harvey removed his brain without the family's prior permission, against the physicist's wish to be cremated."},
+  {id:'cel62',cat:'celebrities',text:"Christopher Lee, the actor from Dracula and The Lord of the Rings, released his first heavy metal album at 87, in 2010 — and the second on his 91st birthday."},
   // <<< CELEBRITIES
   // >>> FICTION (50 faits)
   {id:'fic1',cat:'fiction',text:"Sherlock Holmes never wears a deerstalker hat in Conan Doyle's books. It was added by an illustrator for The Strand magazine, and it stuck forever."},
@@ -929,6 +957,8 @@ const FACTS_EN=[
   {id:'fic58',cat:'fiction',text:"The epistolary novel dominated the 18th century: whole works were made up solely of letters exchanged between characters."},
   {id:'fic59',cat:'fiction',text:"Alexandre Dumas worked with collaborators, notably Auguste Maquet, who prepared research and drafts for his novels."},
   {id:'fic60',cat:'fiction',text:"The term 'science fiction' only took hold in the 1920s: before that, such books were called 'scientific' or 'marvellous' romances."},
+  {id:'fic61',cat:'fiction',text:"Sherlock Holmes never says 'Elementary, my dear Watson' in Conan Doyle's books: the exact phrase appears in none of the 60 stories."},
+  {id:'fic62',cat:'fiction',text:"Conan Doyle killed Sherlock Holmes in 1893, sending him over the Reichenbach Falls — then, under pressure from readers, he brought him back ten years later."},
   // <<< FICTION
   // >>> GAMING (50 faits)
   {id:'gam1',cat:'gaming',text:"Mario was named after Mario Segale, the landlord of Nintendo of America's warehouse, who kept showing up to demand overdue rent."},
@@ -991,6 +1021,8 @@ const FACTS_EN=[
   {id:'gam58',cat:'gaming',text:"The first game to pass a billion dollars in revenue was an arcade title: Space Invaders, in Japan."},
   {id:'gam59',cat:'gaming',text:"Memory cards have vanished from modern consoles, but they were essential on PlayStation: without one, saving was impossible."},
   {id:'gam60',cat:'gaming',text:"Speedrunning has produced tightly codified categories: some records come down to a few thousandths of a second."},
+  {id:'gam61',cat:'gaming',text:"The Sims speak Simlish, an invented language of improvised sounds: Will Wright wanted players to feel the characters' emotions without understanding their words."},
+  {id:'gam62',cat:'gaming',text:"Before he was a plumber, Mario was a carpenter: in Donkey Kong (1981), he was called Jumpman and climbed a construction site."},
   // <<< GAMING
   // >>> CINEMA (50 faits)
   {id:'cin1',cat:'cinema',text:"The sound of Star Wars lightsabers was created by Ben Burtt by blending the hum of an old film projector with the sound of a metal cable being struck."},
@@ -1053,6 +1085,8 @@ const FACTS_EN=[
   {id:'cin58',cat:'cinema',text:"Studio Ghibli takes its name from a word for a hot Saharan wind, chosen to suggest a fresh breeze through animation."},
   {id:'cin59',cat:'cinema',text:"The clapperboard serves picture and sound alike: its snap lets both recordings be synchronised in the edit."},
   {id:'cin60',cat:'cinema',text:"A large share of silent cinema is gone: with no preservation, most of the output of the 1910s and 1920s is considered lost."},
+  {id:'cin61',cat:'cinema',text:"Psycho (1960) broke a taboo: it was the first mainstream American film to show a toilet being flushed on screen."},
+  {id:'cin62',cat:'cinema',text:"The longest film ever made, Logistics (2012), runs 857 hours — over 35 days — following a pedometer's journey from its manufacture in China to its sale in Sweden."},
   // <<< CINEMA
   // >>> MUSIC (50 faits)
   {id:'mus1',cat:'music',text:"Queen guitarist Brian May built his own guitar, the 'Red Special', from an old Victorian fireplace mantelpiece. He still uses it on stage today."},
@@ -1115,6 +1149,8 @@ const FACTS_EN=[
   {id:'mus58',cat:'music',text:"Indonesian gamelan is tuned as a whole ensemble: two different orchestras cannot swap instruments."},
   {id:'mus59',cat:'music',text:"The MP3 format was developed in Germany: it discards sounds the human ear barely registers to shrink the file."},
   {id:'mus60',cat:'music',text:"Castrati dominated European opera in the 17th and 18th centuries: the practice was banned, and the last one was recorded in the early 20th century."},
+  {id:'mus61',cat:'music',text:"The first commercial CD, pressed on 17 August 1982 in Germany, contained ABBA's The Visitors."},
+  {id:'mus62',cat:'music',text:"The Beatles' 'Yesterday' is the most covered song in history: over 2,200 versions have been recorded, from Frank Sinatra to Ray Charles."},
   // <<< MUSIC
   // >>> MYTHOLOGY (50 faits)
   {id:'myth1',cat:'mythology',text:"In Greek mythology, Athena was born fully armored from Zeus's skull after a splitting headache."},
@@ -1177,6 +1213,8 @@ const FACTS_EN=[
   {id:'myth58',cat:'mythology',text:"In Norse myth, Heimdall guards the rainbow bridge Bifröst and can hear the grass grow."},
   {id:'myth59',cat:'mythology',text:"In Greek myth, the Fates spun, measured and then cut the thread of every human life."},
   {id:'myth60',cat:'mythology',text:"In Jewish folklore, the golem is a clay creature animated by an inscribed word and unable to speak."},
+  {id:'myth61',cat:'mythology',text:"To recover his stolen hammer, Thor disguised himself as a bride: in the Norse poem Þrymskviða, he nearly marries the giant Þrymr, wearing Freyja's veil and necklace, before seizing Mjölnir."},
+  {id:'myth62',cat:'mythology',text:"The Trojan Horse does not appear in the Iliad: Homer's poem ends before the fall of Troy; it is Virgil's Aeneid that tells the episode in detail."},
   // <<< MYTHOLOGY
   // >>> PSYCHOLOGY (50 faits)
   {id:'psy1',cat:'psychology',text:"The Dunning-Kruger effect shows that the less competent someone is, the more they overestimate their abilities."},
@@ -1239,6 +1277,8 @@ const FACTS_EN=[
   {id:'psy58',cat:'psychology',text:"The Flynn effect describes the steady rise in average intelligence test scores across the 20th century, forcing regular re-standardisation."},
   {id:'psy59',cat:'psychology',text:"Self-serving bias leads us to credit our successes to our qualities and blame our failures on circumstances."},
   {id:'psy60',cat:'psychology',text:"Primacy and recency effects: in a list, we mostly remember the beginning and the end, and far less the middle."},
+  {id:'psy61',cat:'psychology',text:"The more witnesses there are, the less people help: in Darley and Latané's 1968 experiment, 85% of participants alone reported a simulated seizure, against 31% when four others were thought to hear it too."},
+  {id:'psy62',cat:'psychology',text:"Pupils chosen at random but presented to their teachers as 'about to bloom' progressed more over a year: this is the Pygmalion effect, described in 1968 by Rosenthal and Jacobson."},
   // <<< PSYCHOLOGY
   // >>> OCEANS (50 faits)
   {id:'ocean1',cat:'oceans',text:"Over 80% of the oceans have never been explored — we know the surface of Mars better than our own sea floors."},
@@ -1301,6 +1341,8 @@ const FACTS_EN=[
   {id:'ocean58',cat:'oceans',text:"The deep scattering layer rises and falls every day: billions of organisms come up at night to feed, the largest animal migration on Earth."},
   {id:'ocean59',cat:'oceans',text:"Ocean acidification comes from CO₂ absorbed by seawater, which weakens shells and calcium skeletons."},
   {id:'ocean60',cat:'oceans',text:"Kelp forests grow up to half a metre a day and form ecosystems as rich as coral reefs."},
+  {id:'ocean61',cat:'oceans',text:"When a whale dies and sinks, its body becomes an entire ecosystem: its skeleton can feed and shelter deep-sea communities for decades."},
+  {id:'ocean62',cat:'oceans',text:"On the Great Barrier Reef, over 130 coral species spawn at the same time, a few nights after the full moon: the sea fills with tiny pink, yellow and orange bundles."},
   // <<< OCEANS
   // >>> RECORDS (50 faits)
   {id:'rec1',cat:'records',text:"The world plank record is 9 hours, 30 minutes and 1 second, held by Daniel Scali in 2021."},
@@ -1363,6 +1405,8 @@ const FACTS_EN=[
   {id:'rec58',cat:'records',text:"The longest staircase in the world runs alongside a Swiss funicular and has nearly 11,700 steps."},
   {id:'rec59',cat:'records',text:"The heaviest seed belongs to the coco de mer of the Seychelles: it can weigh over fifteen kilograms."},
   {id:'rec60',cat:'records',text:"The windiest place on the planet is the Antarctic coast, where katabatic winds blow almost without pause."},
+  {id:'rec61',cat:'records',text:"In 1979, Andreas Mihavecz survived 18 days without food or water, locked by mistake in an Austrian cell: he lasted only by licking condensation off the walls."},
+  {id:'rec62',cat:'records',text:"The longest speech ever delivered at the UN lasted 4 hours 29 minutes: Fidel Castro spoke for 269 minutes straight before the General Assembly in 1960."},
   // <<< RECORDS
   // >>> QUOTES (50 faits)
   {id:'quote1',cat:'quotes',text:"'Insanity is doing the same thing over and over expecting different results' — often attributed to Einstein, this quote has no verified source."},
@@ -1425,6 +1469,8 @@ const FACTS_EN=[
   {id:'quote58',cat:'quotes',text:"Kant summed up the Enlightenment in a Latin rallying cry: 'Sapere aude', dare to know."},
   {id:'quote59',cat:'quotes',text:"Rosa Luxemburg argued above all for the freedom of the one who thinks differently."},
   {id:'quote60',cat:'quotes',text:"The line 'Hell is other people' comes from a Sartre play, not from one of his philosophical essays."},
+  {id:'quote61',cat:'quotes',text:"'It is only with the heart that one can see rightly; what is essential is invisible to the eye.' — the secret the fox tells the Little Prince in Saint-Exupéry's tale (1943)."},
+  {id:'quote62',cat:'quotes',text:"'You cannot step into the same river twice': Plato attributes to Heraclitus this image of a world in perpetual change — everything flows, nothing stays."},
   // <<< QUOTES
   // >>> LAWS (50 faits)
   {id:'law1',cat:'laws',text:"In Switzerland, it's illegal to flush the toilet after 10 PM in an apartment building — to preserve neighbors' rest."},
@@ -1487,6 +1533,8 @@ const FACTS_EN=[
   {id:'law58',cat:'laws',text:"In Italy, sitting on monument steps is banned in Rome, a rule enforced around the Pantheon."},
   {id:'law59',cat:'laws',text:"In the UK, a rarely enforced medieval law still reserves certain swans on the Thames for the Crown."},
   {id:'law60',cat:'laws',text:"In France, a mayor once issued a decree banning people from dying in his town for lack of cemetery space — a symbolic move."},
+  {id:'law61',cat:'laws',text:"In France, you can marry a deceased person: Article 171 of the Civil Code lets the President of the Republic authorise a posthumous marriage if the deceased's consent was unequivocal."},
+  {id:'law62',cat:'laws',text:"In Germany, escaping from prison is not in itself an offence: the law treats the urge for freedom as a natural human instinct — only damage or violence committed during the escape is punished."},
   // <<< LAWS
   // >>> TALES (50 faits)
   {id:'tale1',cat:'tales',text:"Little Red Riding Hood was published by Perrault in 1697 — in the original, the wolf eats both grandmother AND child, with no rescue."},
@@ -1549,6 +1597,8 @@ const FACTS_EN=[
   {id:'tale58',cat:'tales',text:"The legend of William Tell and the apple appears in Swiss chronicles only long after the events it describes."},
   {id:'tale59',cat:'tales',text:"Icelandic folklore still leaves room for elves: road works have been rerouted around boulders said to be inhabited."},
   {id:'tale60',cat:'tales',text:"The Grail began as a simple serving dish in Chrétien de Troyes' tale, before his continuators turned it into a sacred cup."},
+  {id:'tale61',cat:'tales',text:"In the Brothers Grimm's Cinderella, the stepsisters mutilate themselves to fit the golden slipper: one cuts off her toe, the other part of her heel — and the blood in the shoe betrays them."},
+  {id:'tale62',cat:'tales',text:"In the first edition of Snow White (1812), the wicked queen is the heroine's own mother: the Brothers Grimm only turned her into a stepmother from 1819 onwards."},
   // <<< TALES
   // >>> DINOSAURS (50 faits)
   {id:'dino1',cat:'dinosaurs',text:"T-Rex had the most powerful bite of any land animal — about 6 tons of pressure, enough to crush a car."},
@@ -1611,6 +1661,8 @@ const FACTS_EN=[
   {id:'dino58',cat:'dinosaurs',text:"Yutyrannus, a relative of T. rex weighing over a tonne, was covered in filamentous feathers."},
   {id:'dino59',cat:'dinosaurs',text:"Growth rings in bone allow a dinosaur's age to be estimated, much like counting the rings of a tree."},
   {id:'dino60',cat:'dinosaurs',text:"The Ghost Ranch site in New Mexico yielded hundreds of Coelophysis piled together, probably trapped by a flood."},
+  {id:'dino61',cat:'dinosaurs',text:"Tyrannosaurus rex lived closer in time to us than to Stegosaurus: about 83 million years separate it from Stegosaurus, against 66 million years to the present day."},
+  {id:'dino62',cat:'dinosaurs',text:"Many dinosaurs breathed like birds: air sacs drove air one way through their lungs, a system more efficient than ours."},
   // <<< DINOSAURS
   // >>> RELIGION (50 faits)
   {id:'rel1',cat:'religion',text:"Vatican City is the smallest country in the world (0.44 km²), yet it has its own postal system, railway station, and even a football team."},
@@ -1673,6 +1725,8 @@ const FACTS_EN=[
   {id:'rel58',cat:'religion',text:"The Jewish New Year, Rosh Hashanah, falls in autumn: the Hebrew calendar is lunar, kept in step with the solar year by extra months."},
   {id:'rel59',cat:'religion',text:"Ancestor veneration is central to several Asian and African traditions, where the dead remain active members of the family."},
   {id:'rel60',cat:'religion',text:"Saint Catherine's Monastery in Sinai has operated without interruption since the 6th century and holds one of the world's oldest libraries."},
+  {id:'rel61',cat:'religion',text:"The Muslim year has only 354 days: purely lunar, it gains about 11 days each year on the solar calendar, so Ramadan passes through every season over 33 years."},
+  {id:'rel62',cat:'religion',text:"Göbekli Tepe, in Turkey, is the oldest known temple: built about 11,600 years ago by hunter-gatherers, before farming was even invented."},
   // <<< RELIGION
   // >>> FLORA (50 faits)
   {id:'flo1',cat:'flora',text:"Trees communicate with each other through an underground fungal network called the 'Wood Wide Web' — they exchange nutrients and warning signals."},
@@ -1735,5 +1789,7 @@ const FACTS_EN=[
   {id:'flo58',cat:'flora',text:"Poppy seeds can lie dormant in the soil for decades and germinate as soon as ploughing brings them back to the light."},
   {id:'flo59',cat:'flora',text:"The cacao tree grows its pods straight from the trunk, a trait known as cauliflory."},
   {id:'flo60',cat:'flora',text:"Peat bog mosses acidify the water and halt decay: they have preserved bodies intact for thousands of years."},
+  {id:'flo61',cat:'flora',text:"The banana plant is not a tree but the world's largest herb: its 'trunk' is a stack of leaf sheaths, without any wood at all."},
+  {id:'flo62',cat:'flora',text:"The Tahina palm of Madagascar flowers only once in its life: after 35 to 50 years of growth, it produces one immense bloom, then dies within a few months."},
   // <<< FLORA
 ];
