@@ -61,6 +61,8 @@ const FACTS_FR=[
   {id:'s58',cat:'science',text:"Certaines bactéries respirent du métal : elles échangent des électrons avec des minéraux de fer au lieu d'utiliser de l'oxygène."},
   {id:'s59',cat:'science',text:"Le sel de table est le produit de deux substances dangereuses : un métal qui s'enflamme dans l'eau et un gaz toxique, inoffensifs une fois liés."},
   {id:'s60',cat:'science',text:"Les fourmis coupe-feuilles pratiquent l'agriculture depuis des millions d'années : elles cultivent un champignon qu'elles nourrissent de feuilles mâchées."},
+  {id:'s61',cat:'science',text:"Les pôles magnétiques de la Terre se sont déjà inversés de nombreuses fois : la dernière inversion complète remonte à environ 780 000 ans, et une boussole aurait alors pointé vers le sud."},
+  {id:'s62',cat:'science',text:"Le graphène n'est qu'une seule couche d'atomes de carbone, épaisse d'un atome — et il est environ 200 fois plus résistant que l'acier à poids égal."},
   // <<< SCIENCE
   // >>> POSITIVE (50 faits)
   {id:'p1',cat:'positive',text:"La tortue verte marine est officiellement passée en 2025 dans la catégorie préoccupation mineure — ses populations ont augmenté de 28 % depuis 1970."},
@@ -123,6 +125,8 @@ const FACTS_FR=[
   {id:'p58',cat:'positive',text:"Le loup est revenu naturellement dans la plupart des pays européens : il était absent de régions entières il y a seulement quarante ans."},
   {id:'p59',cat:'positive',text:"Les banques alimentaires et associations récupèrent chaque année des millions de tonnes d'invendus qui finissaient autrefois en décharge."},
   {id:'p60',cat:'positive',text:"Le nombre de pays ayant aboli la peine de mort est passé d'une poignée dans les années 1970 à plus de 110 aujourd'hui."},
+  {id:'p61',cat:'positive',text:"Marcher en forêt fait baisser le cortisol, la tension et le pouls : au Japon, le « bain de forêt » (shinrin-yoku) est étudié depuis les années 1980, et des expériences menées dans 24 forêts ont mesuré ces effets par rapport à la ville."},
+  {id:'p62',cat:'positive',text:"Écrire chaque semaine cinq choses pour lesquelles on est reconnaissant rend plus optimiste : dans l'expérience d'Emmons et McCullough (2003), ces participants faisaient aussi plus d'exercice et signalaient moins de symptômes physiques."},
   // <<< POSITIVE
   // >>> FUN (50 faits)
   {id:'u1',cat:'fun',text:"Les bananes sont naturellement radioactives. Il faudrait en manger dix milliards d'un coup pour atteindre une dose dangereuse — et tu mourrais d'autre chose avant."},
@@ -185,6 +189,8 @@ const FACTS_FR=[
   {id:'u58',cat:'fun',text:"Les papillons goûtent avec leurs pattes : des récepteurs situés sous leurs pieds leur indiquent si une plante convient à leurs chenilles."},
   {id:'u59',cat:'fun',text:"Un pissenlit peut libérer jusqu'à 400 graines munies de parachutes capables de voler plusieurs kilomètres."},
   {id:'u60',cat:'fun',text:"Le Tetris a été créé en 1984 par un informaticien soviétique qui n'a touché aucun droit dessus pendant des années : les revenus allaient à l'État."},
+  {id:'u61',cat:'fun',text:"Chaque chien a une truffe unique : le motif de crêtes et de sillons de son nez est propre à chaque individu, comme une empreinte digitale, et il ne change pas avec l'âge."},
+  {id:'u62',cat:'fun',text:"Fredric Baur, le chimiste qui a conçu la boîte de Pringles, était si fier de son invention qu'à sa mort en 2008, une partie de ses cendres a été enterrée dans une boîte de Pringles Original."},
   // <<< FUN
   // >>> HISTORY (50 faits)
   {id:'h1',cat:'history',text:"Les Romains utilisaient de l'urine humaine comme dentifrice et pour blanchir leurs vêtements — l'ammoniaque qu'elle contient est effectivement un détachant naturel."},
@@ -247,6 +253,8 @@ const FACTS_FR=[
   {id:'h58',cat:'history',text:"Le Zimbabwe tire son nom du Grand Zimbabwe, une cité de pierre bâtie sans mortier entre le XIᵉ et le XVᵉ siècle."},
   {id:'h59',cat:'history',text:"La Ligue hanséatique, alliance de villes marchandes autour de la Baltique, a dominé le commerce nordique pendant près de quatre siècles sans être un État."},
   {id:'h60',cat:'history',text:"Le calendrier grégorien a fait disparaître dix jours en 1582 : on est passé du 4 au 15 octobre, et certains pays ont attendu des siècles pour l'adopter."},
+  {id:'h61',cat:'history',text:"En 1943, les Britanniques ont fait échouer un cadavre en Espagne avec de faux documents secrets : l'opération Mincemeat a convaincu Hitler que les Alliés débarqueraient en Grèce plutôt qu'en Sicile."},
+  {id:'h62',cat:'history',text:"La « guerre de 335 ans » entre les îles Scilly et les Pays-Bas, déclarée en 1651, s'est terminée en 1986 sans qu'un seul coup de feu soit tiré — et sa déclaration même est aujourd'hui contestée."},
   // <<< HISTORY
   // >>> SPACE (50 faits)
   {id:'sp1',cat:'space',text:"Un jour sur Vénus est plus long qu'une année sur Vénus — la planète tourne si lentement sur elle-même que le Soleil y lève à l'ouest."},
@@ -309,6 +317,8 @@ const FACTS_FR=[
   {id:'sp58',cat:'space',text:"Les aurores ne sont pas réservées à la Terre : Jupiter en produit de gigantesques, des centaines de fois plus puissantes que les nôtres."},
   {id:'sp59',cat:'space',text:"La station Mir est restée habitée presque en continu pendant une décennie avant d'être volontairement précipitée dans le Pacifique en 2001."},
   {id:'sp60',cat:'space',text:"Le fond diffus cosmologique est la plus vieille lumière de l'univers : émise environ 380 000 ans après le Big Bang, elle baigne encore tout le ciel."},
+  {id:'sp61',cat:'space',text:"Un jour solaire sur Mercure, d'un lever de Soleil au suivant, dure environ 176 jours terrestres — soit deux années mercuriennes entières."},
+  {id:'sp62',cat:'space',text:"Sur Mars, les couchers de Soleil sont bleus : la poussière fine de l'atmosphère laisse la lumière bleue rester près du Soleil, pendant que le reste du ciel vire au jaune orangé."},
   // <<< SPACE
   // >>> ANIMALS (50 faits)
   {id:'a1',cat:'animals',text:"Les pieuvres possèdent trois cœurs, du sang bleu et neuf cerveaux — un central et un par tentacule, chacun capable d'agir de façon autonome."},
@@ -371,6 +381,8 @@ const FACTS_FR=[
   {id:'a58',cat:'animals',text:"Le poisson-lune pond des centaines de millions d'œufs en une saison, plus que tout autre vertébré connu."},
   {id:'a59',cat:'animals',text:"Les chiens de prairie ont un langage d'alerte détaillé : leurs cris distinguent le type de prédateur, sa taille et même la couleur de ses vêtements."},
   {id:'a60',cat:'animals',text:"Le scarabée bombardier projette un jet chimique bouillant depuis son abdomen, produit par une réaction déclenchée au moment du tir."},
+  {id:'a61',cat:'animals',text:"La crevette-mante frappe deux fois en un seul coup : sa massue part à plus de 20 m/s, puis les bulles de cavitation qu'elle crée implosent et frappent sa proie une seconde fois."},
+  {id:'a62',cat:'animals',text:"Le bec du macareux moine brille sous la lumière ultraviolette : certaines de ses parties colorées deviennent fluorescentes, un signal que les autres macareux, sensibles aux UV, peuvent percevoir."},
   // <<< ANIMALS
   // >>> BODY (50 faits)
   {id:'b1',cat:'body',text:"L'ADN contenu dans une seule de tes cellules mesure deux mètres de long ; celui de tout ton corps dépasse mille fois la distance Terre-Soleil."},
@@ -433,6 +445,8 @@ const FACTS_FR=[
   {id:'b58',cat:'body',text:"La rate sert de réservoir de sang et de filtre : elle retire de la circulation les globules rouges usés."},
   {id:'b59',cat:'body',text:"Le rythme circadien est réglé par une horloge interne située dans l'hypothalamus, recalée chaque jour par la lumière du matin."},
   {id:'b60',cat:'body',text:"Les os produisent une hormone, l'ostéocalcine, qui influence le métabolisme : le squelette n'est pas qu'une charpente passive."},
+  {id:'b61',cat:'body',text:"Le corps humain émet une lumière visible, mais environ 1 000 fois trop faible pour nos yeux : cette lueur, mesurée en 2009, culmine en fin d'après-midi, vers 16 h."},
+  {id:'b62',cat:'body',text:"L'empreinte de la langue est unique : la forme et la texture de chaque langue diffèrent d'une personne à l'autre, même entre vrais jumeaux."},
   // <<< BODY
   // >>> ARTS (50 faits)
   {id:'ar1',cat:'arts',text:"Salvador Dalí dessinait souvent au dos de ses chèques au restaurant, sachant que les propriétaires ne les encaisseraient jamais pour conserver l'œuvre originale."},
@@ -495,6 +509,8 @@ const FACTS_FR=[
   {id:'ar58',cat:'arts',text:"La plus ancienne partition musicale complète connue est un chant grec gravé sur une stèle funéraire, l'épitaphe de Seikilos."},
   {id:'ar59',cat:'arts',text:"Les estampes japonaises ont profondément marqué les impressionnistes : Van Gogh en collectionnait des centaines et en a copié plusieurs."},
   {id:'ar60',cat:'arts',text:"Le Théâtre du Globe de Shakespeare a brûlé en 1613 pendant une représentation : un canon de scène avait mis le feu au toit de chaume."},
+  {id:'ar61',cat:'arts',text:"Le nez du Sphinx n'a pas été détruit par Napoléon : des dessins montrent déjà le Sphinx sans nez en 1737, plus de soixante ans avant l'expédition française de 1798."},
+  {id:'ar62',cat:'arts',text:"La plus ancienne photographie conservée, Point de vue du Gras de Niépce (1826-1827), a exigé une pose d'au moins huit heures — peut-être plusieurs jours."},
   // <<< ARTS
   // >>> INVENTIONS (50 faits)
   {id:'inv1',cat:'inventions',text:"Le micro-ondes a été inventé par accident en 1945 quand un ingénieur a remarqué que son chocolat avait fondu dans sa poche près d'un radar."},
@@ -557,6 +573,8 @@ const FACTS_FR=[
   {id:'inv58',cat:'inventions',text:"La souris d'ordinateur a été présentée en 1968 lors d'une démonstration qui montrait aussi le clic, les fenêtres et le travail à distance."},
   {id:'inv59',cat:'inventions',text:"Le parachute a été dessiné par Léonard de Vinci vers 1485 : un modèle construit selon ses plans a été testé avec succès cinq siècles plus tard."},
   {id:'inv60',cat:'inventions',text:"La fibre optique transporte la lumière par réflexion totale, un principe démontré dès le XIXᵉ siècle avec un simple jet d'eau."},
+  {id:'inv61',cat:'inventions',text:"Le verre de sécurité est né d'une fiole tombée en 1903 : le chimiste Édouard Bénédictus a vu qu'un film de cellulose resté à l'intérieur avait retenu les éclats, puis il a créé le verre Triplex."},
+  {id:'inv62',cat:'inventions',text:"La superglue a d'abord été rejetée parce qu'elle collait trop : en 1942, Harry Coover cherchait un plastique transparent pour viseurs, et il n'a reconnu son adhésif qu'en 1951."},
   // <<< INVENTIONS
   // >>> WORLD (50 faits)
   {id:'w1',cat:'world',text:"En Suisse, il est illégal de posséder un seul cochon d'Inde — la loi oblige à en avoir au moins deux, car l'isolement est considéré comme une maltraitance."},
@@ -619,6 +637,8 @@ const FACTS_FR=[
   {id:'w58',cat:'world',text:"L'Australie compte une clôture de plus de 5 000 km, construite pour protéger les troupeaux des dingos."},
   {id:'w59',cat:'world',text:"Le Portugal et l'Espagne se partagent la plus vieille frontière stable d'Europe, quasiment inchangée depuis le XIIIᵉ siècle."},
   {id:'w60',cat:'world',text:"Les Philippines comptent plus de 7 000 îles, et une bonne partie n'a toujours pas de nom officiel."},
+  {id:'w61',cat:'world',text:"La Suède compte environ 221 800 îles, plus que tout autre pays au monde — et la plupart sont inhabitées."},
+  {id:'w62',cat:'world',text:"Le Soudan du Sud est le plus jeune pays du monde : il a proclamé son indépendance le 9 juillet 2011, après un référendum approuvé par 98,8 % des votants."},
   // <<< WORLD
   // >>> LANGUAGE (50 faits)
   {id:'l1',cat:'language',text:"Le mot « robot » vient du tchèque « robota » qui signifie « travail forcé » — inventé par l'écrivain Karel Čapek dans une pièce de théâtre de 1920."},
@@ -681,6 +701,8 @@ const FACTS_FR=[
   {id:'l58',cat:'language',text:"Une langue disparaît environ toutes les deux semaines : sur les 7 000 recensées, près de la moitié pourrait s'éteindre en un siècle."},
   {id:'l59',cat:'language',text:"Le mot « bureau » désignait d'abord une étoffe de laine grossière dont on recouvrait les tables, avant de nommer la table elle-même."},
   {id:'l60',cat:'language',text:"L'hébreu est la seule langue morte redevenue langue maternelle courante : il n'était plus parlé au quotidien depuis des siècles."},
+  {id:'l61',cat:'language',text:"Le rotokas, parlé en Papouasie-Nouvelle-Guinée, s'écrit avec seulement 12 lettres — le plus petit alphabet en usage au monde."},
+  {id:'l62',cat:'language',text:"Le japonais a un mot pour les livres achetés mais jamais lus qui s'entassent : tsundoku, un jeu de mots de l'ère Meiji entre « entasser » et « lire »."},
   // <<< LANGUAGE
   // >>> FOOD (50 faits)
   {id:'f1',cat:'food',text:"Le miel est l'un des rares aliments qui ne se périme jamais — des archéologues ont trouvé du miel vieux de 3 000 ans dans des tombes égyptiennes, encore parfaitement comestible."},
@@ -743,6 +765,8 @@ const FACTS_FR=[
   {id:'f58',cat:'food',text:"Le kimchi se décline en centaines de recettes régionales en Corée, bien au-delà de la version au chou blanc connue à l'étranger."},
   {id:'f59',cat:'food',text:"L'huître change de sexe plusieurs fois au cours de sa vie, ce qui complique l'élevage sélectif."},
   {id:'f60',cat:'food',text:"Le poivre du Sichuan ne pique pas vraiment : il provoque un léger engourdissement électrique dû à une molécule agissant sur les nerfs tactiles."},
+  {id:'f61',cat:'food',text:"Chez les Aztèques, les fèves de cacao servaient de monnaie : un petit lapin coûtait 30 fèves, un avocat une seule — et les fausses fèves existaient déjà."},
+  {id:'f62',cat:'food',text:"À l'origine, le sushi n'était pas un plat de poisson cru mais une conserve : le poisson fermentait des mois dans du riz cuit, et le riz, réduit en pâte, était jeté."},
   // <<< FOOD
   // >>> SPORTS (50 faits)
   {id:'sp01',cat:'sports',text:"Usain Bolt a couru le 100 mètres en 9,58 secondes en 2009 — une vitesse de pointe de 44,72 km/h."},
@@ -805,6 +829,8 @@ const FACTS_FR=[
   {id:'sp058',cat:'sports',text:"Le marathon de Boston, créé en 1897, est la plus ancienne course annuelle de ce type encore disputée."},
   {id:'sp059',cat:'sports',text:"Les arbitres de football n'ont utilisé de cartons jaunes et rouges qu'à partir de 1970 : l'idée est venue d'un feu de circulation."},
   {id:'sp060',cat:'sports',text:"Le record du monde de l'heure à vélo se dispute sur piste : le coureur tourne seul pendant soixante minutes, sans repère ni adversaire."},
+  {id:'sp061',cat:'sports',text:"Le plus long match de tennis de l'histoire a duré 11 h 05 sur trois jours : à Wimbledon en 2010, Isner a battu Mahut 70-68 au cinquième set."},
+  {id:'sp062',cat:'sports',text:"Le golf a disparu des Jeux olympiques pendant 112 ans : présent en 1900 et 1904, il n'est revenu qu'à Rio en 2016."},
   // <<< SPORTS
   // >>> CELEBRITIES (50 faits)
   {id:'cel1',cat:'celebrities',text:"Avant d'être acteur, Christopher Walken a travaillé comme dompteur de lions dans un cirque itinérant."},
@@ -867,6 +893,8 @@ const FACTS_FR=[
   {id:'cel58',cat:'celebrities',text:"Le compositeur Antonio Vivaldi était prêtre, surnommé « le prêtre roux » : il enseignait la musique dans un orphelinat de filles à Venise."},
   {id:'cel59',cat:'celebrities',text:"Avant de fonder Patagonia, Yvon Chouinard forgeait des pitons d'escalade à la main et les vendait depuis le coffre de sa voiture."},
   {id:'cel60',cat:'celebrities',text:"Le peintre Paul Gauguin a été agent de change à Paris pendant plus de dix ans avant de tout quitter pour la peinture, à trente-cinq ans passés."},
+  {id:'cel61',cat:'celebrities',text:"À la mort d'Einstein en 1955, le pathologiste Thomas Harvey a prélevé son cerveau sans l'accord préalable de la famille, contre le souhait du physicien d'être incinéré."},
+  {id:'cel62',cat:'celebrities',text:"Christopher Lee, l'acteur de Dracula et du Seigneur des anneaux, a sorti son premier album de heavy metal à 87 ans, en 2010 — le second le jour de ses 91 ans."},
   // <<< CELEBRITIES
   // >>> FICTION (50 faits)
   {id:'fic1',cat:'fiction',text:"Sherlock Holmes ne porte jamais de casquette de chasseur dans les livres de Conan Doyle. C'est un illustrateur du magazine Strand qui l'a ajoutée, et elle est restée."},
@@ -929,6 +957,8 @@ const FACTS_FR=[
   {id:'fic58',cat:'fiction',text:"Le roman épistolaire a dominé le XVIIIᵉ siècle : des œuvres entières étaient composées uniquement de lettres échangées entre personnages."},
   {id:'fic59',cat:'fiction',text:"Alexandre Dumas travaillait avec des collaborateurs, dont Auguste Maquet, qui préparait la documentation et des ébauches de ses romans."},
   {id:'fic60',cat:'fiction',text:"Le terme « science-fiction » ne s'est imposé que dans les années 1920 : avant, on parlait de romans « scientifiques » ou « merveilleux »."},
+  {id:'fic61',cat:'fiction',text:"Sherlock Holmes ne dit jamais « Élémentaire, mon cher Watson » dans les livres de Conan Doyle : la phrase exacte n'apparaît dans aucune des 60 histoires."},
+  {id:'fic62',cat:'fiction',text:"Conan Doyle a tué Sherlock Holmes en 1893, précipité dans les chutes du Reichenbach — puis, sous la pression des lecteurs, il l'a ressuscité dix ans plus tard."},
   // <<< FICTION
   // >>> GAMING (50 faits)
   {id:'gam1',cat:'gaming',text:"Le nom de Mario vient de Mario Segale, le propriétaire des entrepôts de Nintendo America, qui se pointait régulièrement pour réclamer son loyer en retard."},
@@ -991,6 +1021,8 @@ const FACTS_FR=[
   {id:'gam58',cat:'gaming',text:"Le premier jeu à avoir dépassé le milliard de dollars de recettes était un jeu d'arcade : Space Invaders, au Japon."},
   {id:'gam59',cat:'gaming',text:"Les cartes mémoire ont disparu des consoles modernes, mais elles étaient indispensables sur PlayStation : sans elles, aucune sauvegarde n'était possible."},
   {id:'gam60',cat:'gaming',text:"Le speedrunning a donné naissance à des catégories très codifiées : certains records se jouent à quelques millièmes de seconde près."},
+  {id:'gam61',cat:'gaming',text:"Les Sims parlent le simlish, une langue inventée faite de sons improvisés : Will Wright voulait que les joueurs ressentent les émotions des personnages sans comprendre leurs mots."},
+  {id:'gam62',cat:'gaming',text:"Avant d'être plombier, Mario était charpentier : dans Donkey Kong (1981), il s'appelait Jumpman et grimpait sur un chantier de construction."},
   // <<< GAMING
   // >>> CINEMA (50 faits)
   {id:'cin1',cat:'cinema',text:"Le bruit des sabres laser de Star Wars a été créé par Ben Burtt en mélangeant le ronronnement d'un vieux projecteur de cinéma avec le son d'un câble métallique frappé."},
@@ -1053,6 +1085,8 @@ const FACTS_FR=[
   {id:'cin58',cat:'cinema',text:"Le studio Ghibli tire son nom d'un mot désignant un vent chaud du Sahara, choisi pour évoquer un souffle nouveau sur l'animation."},
   {id:'cin59',cat:'cinema',text:"Le clap de tournage sert autant à l'image qu'au son : son claquement permet de synchroniser les deux enregistrements au montage."},
   {id:'cin60',cat:'cinema',text:"Une grande partie des films muets a disparu : faute de conservation, on estime que la majorité de la production des années 1910-1920 est perdue."},
+  {id:'cin61',cat:'cinema',text:"Psychose (1960) a brisé un tabou : c'est le premier film américain grand public à montrer une chasse d'eau tirée à l'écran."},
+  {id:'cin62',cat:'cinema',text:"Le film le plus long jamais réalisé, Logistics (2012), dure 857 heures — plus de 35 jours — et suit le voyage d'un podomètre de sa fabrication en Chine à sa vente en Suède."},
   // <<< CINEMA
   // >>> MUSIC (50 faits)
   {id:'mus1',cat:'music',text:"Brian May, guitariste de Queen, a fabriqué sa propre guitare surnommée la « Red Special » à partir d'une vieille cheminée victorienne — elle lui sert encore aujourd'hui."},
@@ -1115,6 +1149,8 @@ const FACTS_FR=[
   {id:'mus58',cat:'music',text:"Le gamelan indonésien s'accorde par ensemble entier : deux orchestres différents ne peuvent pas échanger leurs instruments."},
   {id:'mus59',cat:'music',text:"Le format MP3 a été mis au point en Allemagne : il supprime les sons que l'oreille humaine perçoit mal pour alléger les fichiers."},
   {id:'mus60',cat:'music',text:"Les castrats dominaient l'opéra européen aux XVIIᵉ et XVIIIᵉ siècles : la pratique a été interdite, et le dernier a été enregistré au début du XXᵉ siècle."},
+  {id:'mus61',cat:'music',text:"Le premier CD commercial, pressé le 17 août 1982 en Allemagne, contenait The Visitors d'ABBA."},
+  {id:'mus62',cat:'music',text:"« Yesterday » des Beatles est la chanson la plus reprise de l'histoire : plus de 2 200 versions ont été recensées, de Frank Sinatra à Ray Charles."},
   // <<< MUSIC
   // >>> MYTHOLOGY (50 faits)
   {id:'myth1',cat:'mythology',text:"Dans la mythologie grecque, Athéna est née toute armée du crâne de Zeus après un violent mal de tête."},
@@ -1177,6 +1213,8 @@ const FACTS_FR=[
   {id:'myth58',cat:'mythology',text:"Dans la mythologie nordique, Heimdall veille sur le pont arc-en-ciel Bifröst et entend pousser l'herbe."},
   {id:'myth59',cat:'mythology',text:"Dans la mythologie grecque, les Moires filaient, mesuraient puis coupaient le fil de chaque vie humaine."},
   {id:'myth60',cat:'mythology',text:"Dans le folklore juif, le golem est une créature d'argile animée par un mot inscrit, incapable de parler."},
+  {id:'myth61',cat:'mythology',text:"Pour récupérer son marteau volé, Thor s'est déguisé en mariée : dans le poème nordique Þrymskviða, il épouse presque le géant Þrymr, voile et collier de Freyja à l'appui, avant de saisir Mjölnir."},
+  {id:'myth62',cat:'mythology',text:"Le cheval de Troie n'apparaît pas dans l'Iliade : le poème d'Homère se termine avant la chute de Troie ; c'est l'Énéide de Virgile qui raconte l'épisode en détail."},
   // <<< MYTHOLOGY
   // >>> PSYCHOLOGY (50 faits)
   {id:'psy1',cat:'psychology',text:"L'effet Dunning-Kruger montre que moins on est compétent dans un domaine, plus on surestime ses capacités."},
@@ -1239,6 +1277,8 @@ const FACTS_FR=[
   {id:'psy58',cat:'psychology',text:"L'effet Flynn désigne la hausse continue des scores moyens aux tests d'intelligence au fil du XXᵉ siècle, obligeant à réétalonner régulièrement les tests."},
   {id:'psy59',cat:'psychology',text:"Le biais d'autocomplaisance nous pousse à attribuer nos réussites à nos qualités et nos échecs aux circonstances."},
   {id:'psy60',cat:'psychology',text:"L'effet de récence et de primauté : dans une liste, on retient surtout le début et la fin, et beaucoup moins le milieu."},
+  {id:'psy61',cat:'psychology',text:"Plus il y a de témoins, moins on aide : dans l'expérience de Darley et Latané (1968), 85 % des participants seuls signalaient une crise simulée, contre 31 % quand quatre autres personnes étaient censées l'entendre."},
+  {id:'psy62',cat:'psychology',text:"Des élèves choisis au hasard mais présentés à leurs enseignants comme « sur le point d'éclore » ont progressé davantage en un an : c'est l'effet Pygmalion, décrit en 1968 par Rosenthal et Jacobson."},
   // <<< PSYCHOLOGY
   // >>> OCEANS (50 faits)
   {id:'ocean1',cat:'oceans',text:"Plus de 80 % des océans n'ont jamais été explorés — on connaît mieux la surface de Mars que le fond de nos mers."},
@@ -1301,6 +1341,8 @@ const FACTS_FR=[
   {id:'ocean58',cat:'oceans',text:"La couche de diffusion profonde monte et descend chaque jour : des milliards d'organismes remontent la nuit pour se nourrir, c'est la plus grande migration animale du monde."},
   {id:'ocean59',cat:'oceans',text:"L'acidification des océans vient du CO₂ absorbé par l'eau, ce qui fragilise les coquilles et les squelettes calcaires."},
   {id:'ocean60',cat:'oceans',text:"Les forêts de kelp poussent jusqu'à un demi-mètre par jour et forment des écosystèmes aussi riches que les récifs coralliens."},
+  {id:'ocean61',cat:'oceans',text:"Quand une baleine meurt et coule, son corps devient un écosystème entier : son squelette peut nourrir et abriter des communautés des profondeurs pendant des décennies."},
+  {id:'ocean62',cat:'oceans',text:"Sur la Grande Barrière de corail, plus de 130 espèces de coraux pondent en même temps, quelques nuits après la pleine lune : la mer se remplit de minuscules paquets roses, jaunes et orange."},
   // <<< OCEANS
   // >>> RECORDS (50 faits)
   {id:'rec1',cat:'records',text:"Le record du monde de planche (gainage) est de 9 heures, 30 minutes et 1 seconde, détenu par Daniel Scali en 2021."},
@@ -1363,6 +1405,8 @@ const FACTS_FR=[
   {id:'rec58',cat:'records',text:"L'escalier le plus long du monde longe un funiculaire suisse et compte près de 11 700 marches."},
   {id:'rec59',cat:'records',text:"La graine la plus lourde est celle du cocotier de mer des Seychelles : elle peut dépasser quinze kilogrammes."},
   {id:'rec60',cat:'records',text:"L'endroit le plus venteux de la planète est la côte antarctique : des vents catabatiques y soufflent presque sans interruption."},
+  {id:'rec61',cat:'records',text:"En 1979, Andreas Mihavecz a survécu 18 jours sans nourriture ni eau, enfermé par erreur dans une cellule autrichienne : il n'a tenu qu'en léchant la condensation sur les murs."},
+  {id:'rec62',cat:'records',text:"Le plus long discours jamais prononcé à l'ONU a duré 4 h 29 : Fidel Castro a parlé 269 minutes d'affilée devant l'Assemblée générale en 1960."},
   // <<< RECORDS
   // >>> QUOTES (50 faits)
   {id:'quote1',cat:'quotes',text:"« La folie, c'est de faire toujours la même chose et de s'attendre à un résultat différent. » — cette phrase souvent attribuée à Einstein n'a aucune source vérifiable."},
@@ -1425,6 +1469,8 @@ const FACTS_FR=[
   {id:'quote58',cat:'quotes',text:"Kant résumait les Lumières par un mot d'ordre latin : « Sapere aude », ose savoir."},
   {id:'quote59',cat:'quotes',text:"Rosa Luxemburg défendait avant tout la liberté de celui qui pense autrement."},
   {id:'quote60',cat:'quotes',text:"La phrase « L'enfer, c'est les autres » vient d'une pièce de Sartre, et non d'un de ses essais philosophiques."},
+  {id:'quote61',cat:'quotes',text:"« On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux. » — le secret que le renard confie au Petit Prince, dans le conte de Saint-Exupéry (1943)."},
+  {id:'quote62',cat:'quotes',text:"« On ne se baigne jamais deux fois dans le même fleuve » : Platon attribue à Héraclite cette image du monde en perpétuel changement — tout coule, rien ne demeure."},
   // <<< QUOTES
   // >>> LAWS (50 faits)
   {id:'law1',cat:'laws',text:"En Suisse, il est interdit de tirer la chasse d'eau après 22 heures dans un immeuble — pour préserver le repos des voisins."},
@@ -1487,6 +1533,8 @@ const FACTS_FR=[
   {id:'law58',cat:'laws',text:"En Italie, il est interdit de s'asseoir sur les marches des monuments à Rome, une règle appliquée aux abords du Panthéon."},
   {id:'law59',cat:'laws',text:"Au Royaume-Uni, une loi médiévale rarement appliquée réserve encore certains cygnes de la Tamise à la Couronne."},
   {id:'law60',cat:'laws',text:"En France, un maire a interdit par arrêté de mourir dans sa commune, faute de place au cimetière — une décision symbolique."},
+  {id:'law61',cat:'laws',text:"En France, on peut épouser une personne décédée : l'article 171 du Code civil permet au Président de la République d'autoriser un mariage posthume si le consentement du défunt était sans équivoque."},
+  {id:'law62',cat:'laws',text:"En Allemagne, s'évader de prison n'est pas en soi un délit : le droit considère le désir de liberté comme un instinct humain naturel — seuls les dégâts ou violences commis pendant la fuite sont punis."},
   // <<< LAWS
   // >>> TALES (50 faits)
   {id:'tale1',cat:'tales',text:"Le Petit Chaperon rouge a été publié par Perrault en 1697 — dans la version originale, le loup mange la grand-mère ET l'enfant, sans sauvetage."},
@@ -1549,6 +1597,8 @@ const FACTS_FR=[
   {id:'tale58',cat:'tales',text:"La légende de Guillaume Tell et de la pomme n'apparaît dans les chroniques suisses que longtemps après les faits supposés."},
   {id:'tale59',cat:'tales',text:"Le folklore islandais accorde encore une place aux elfes : des chantiers ont été déviés pour contourner des rochers réputés habités."},
   {id:'tale60',cat:'tales',text:"La légende du Graal a d'abord été un simple plat dans le récit de Chrétien de Troyes, avant de devenir une coupe sacrée chez ses continuateurs."},
+  {id:'tale61',cat:'tales',text:"Dans le Cendrillon des frères Grimm, les demi-sœurs se mutilent pour enfiler la pantoufle d'or : l'une se coupe l'orteil, l'autre un bout de talon — et le sang dans la chaussure les trahit."},
+  {id:'tale62',cat:'tales',text:"Dans la première édition de Blanche-Neige (1812), la méchante reine est la propre mère de l'héroïne : les frères Grimm ne l'ont transformée en belle-mère qu'à partir de 1819."},
   // <<< TALES
   // >>> DINOSAURS (50 faits)
   {id:'dino1',cat:'dinosaurs',text:"Le T-Rex avait la morsure la plus puissante de tous les animaux terrestres — environ 6 tonnes de pression, assez pour broyer une voiture."},
@@ -1611,6 +1661,8 @@ const FACTS_FR=[
   {id:'dino58',cat:'dinosaurs',text:"Le Yutyrannus, cousin du T-Rex pesant plus d'une tonne, portait des plumes filamenteuses sur tout le corps."},
   {id:'dino59',cat:'dinosaurs',text:"Des anneaux de croissance dans les os permettent d'estimer l'âge d'un dinosaure, comme on compte ceux d'un arbre."},
   {id:'dino60',cat:'dinosaurs',text:"Le site de Ghost Ranch, au Nouveau-Mexique, a livré des centaines de Coelophysis entassés, probablement piégés par une crue."},
+  {id:'dino61',cat:'dinosaurs',text:"Le Tyrannosaurus rex a vécu plus près de nous que du stégosaure : environ 83 millions d'années le séparent du stégosaure, contre 66 millions d'années jusqu'à aujourd'hui."},
+  {id:'dino62',cat:'dinosaurs',text:"Beaucoup de dinosaures respiraient comme les oiseaux : des sacs aériens faisaient circuler l'air à sens unique dans leurs poumons, un système plus efficace que le nôtre."},
   // <<< DINOSAURS
   // >>> RELIGION (50 faits)
   {id:'rel1',cat:'religion',text:"Le Vatican est le plus petit État du monde (0,44 km²), mais il possède son propre système postal, sa gare et même une équipe de football."},
@@ -1673,6 +1725,8 @@ const FACTS_FR=[
   {id:'rel58',cat:'religion',text:"Le Nouvel An juif, Roch Hachana, se célèbre en automne : le calendrier hébraïque est lunaire, ajusté au cycle solaire par des mois supplémentaires."},
   {id:'rel59',cat:'religion',text:"Le culte des ancêtres occupe une place centrale dans plusieurs traditions d'Asie et d'Afrique, où les défunts restent membres actifs de la famille."},
   {id:'rel60',cat:'religion',text:"Le monastère Sainte-Catherine, au Sinaï, fonctionne sans interruption depuis le VIᵉ siècle et abrite l'une des plus anciennes bibliothèques du monde."},
+  {id:'rel61',cat:'religion',text:"L'année musulmane ne compte que 354 jours : purement lunaire, elle avance d'environ 11 jours chaque année sur le calendrier solaire, et le ramadan traverse ainsi toutes les saisons en 33 ans."},
+  {id:'rel62',cat:'religion',text:"Göbekli Tepe, en Turquie, est le plus ancien temple connu : bâti il y a environ 11 600 ans par des chasseurs-cueilleurs, avant même l'invention de l'agriculture."},
   // <<< RELIGION
   // >>> FLORA (50 faits)
   {id:'flo1',cat:'flora',text:"Les arbres communiquent entre eux via un réseau souterrain de champignons appelé « Wood Wide Web » — ils s'échangent des nutriments et des signaux d'alarme."},
@@ -1735,5 +1789,7 @@ const FACTS_FR=[
   {id:'flo58',cat:'flora',text:"Les graines de coquelicot peuvent rester dormantes des décennies dans le sol et germer dès qu'un labour les ramène à la lumière."},
   {id:'flo59',cat:'flora',text:"Le cacaoyer fait pousser ses fruits directement sur le tronc, une particularité appelée cauliflorie."},
   {id:'flo60',cat:'flora',text:"Les sphaignes des tourbières acidifient l'eau et bloquent la décomposition : elles ont conservé intacts des corps vieux de plusieurs millénaires."},
+  {id:'flo61',cat:'flora',text:"Le bananier n'est pas un arbre mais la plus grande herbe du monde : son « tronc » est un empilement de gaines de feuilles, sans le moindre bois."},
+  {id:'flo62',cat:'flora',text:"Le palmier Tahina, à Madagascar, ne fleurit qu'une fois dans sa vie : après 35 à 50 ans de croissance, il produit une immense floraison, puis meurt en quelques mois."},
   // <<< FLORA
 ];
