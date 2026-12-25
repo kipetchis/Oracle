@@ -409,7 +409,7 @@ function getThematicFact(date) {
   };
 
   const relKey = String(diffDays);
-  if (easterRelative[relKey]) return easterRelative[relKey][lang] || easterRelative[relKey]['fr'];
+  if (easterRelative[relKey]) { var d = Object.assign({}, easterRelative[relKey][lang] || easterRelative[relKey]['fr']); d.ddKey = easterRelative[relKey].ddKey; return d; }
 
   return null;
 }
