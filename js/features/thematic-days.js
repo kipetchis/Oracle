@@ -318,13 +318,13 @@ const THEMATIC_DAYS = {
   },
   "12-31": {
     fr: { label:"✦ Réveillon du Nouvel An", icon:"🥂",
-      text:"Le réveillon du 31 décembre célèbre la Saint-Sylvestre, du nom du pape Sylvestre Ier mort le 31 décembre 335. La tradition des feux d'artifice de minuit est née à Édimbourg au XVIIe siècle, avant de se répandre dans le monde entier.",
+      text:"Le réveillon du 31 décembre porte le nom de Saint-Sylvestre, du pape Sylvestre Ier mort le 31 décembre 335. À Édimbourg, le Hogmanay, attesté dès le début du XVIIe siècle, est devenu l'une des plus grandes fêtes du Nouvel An, avec son feu d'artifice de minuit au-dessus du château.",
       src:{n:"Encyclopædia Britannica — New Year's Eve", u:"https://www.britannica.com/topic/New-Years-Day"}},
     en: { label:"✦ New Year's Eve", icon:"🥂",
-      text:"New Year's Eve celebrates the feast of Saint Sylvester, named after Pope Sylvester I who died on December 31, 335. The tradition of midnight fireworks originated in Edinburgh in the 17th century, before spreading worldwide.",
+      text:"New Year's Eve takes its French name, Saint-Sylvestre, from Pope Sylvester I, who died on 31 December 335. In Edinburgh, Hogmanay, attested from the early 17th century, has become one of the world's biggest New Year celebrations, with midnight fireworks above the castle.",
       src:{n:"Encyclopædia Britannica — New Year's Eve", u:"https://www.britannica.com/topic/New-Years-Day"},
     es: { label:"✦ Nochevieja", icon:"🥂",
-      text:"La Nochevieja del 31 de diciembre celebra la festividad de San Silvestre, papa fallecido el 31 de diciembre de 335. La tradición de los fuegos artificiales a medianoche nació en Edimburgo en el siglo XVII, antes de extenderse por todo el mundo.",
+      text:"La Nochevieja del 31 de diciembre lleva el nombre de San Silvestre, papa fallecido el 31 de diciembre de 335. En Edimburgo, el Hogmanay, atestiguado desde principios del siglo XVII, se ha convertido en una de las mayores fiestas de Año Nuevo, con fuegos artificiales a medianoche sobre el castillo.",
       src:{n:"Encyclopædia Britannica — New Year's Eve", u:"https://www.britannica.com/topic/New-Years-Day"}}}
   },
 };
